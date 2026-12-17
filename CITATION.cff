@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite the Fakeboy research software and preprint."
-title: "Fakeboy: Small Predictive Units for Feedback Control in Changing Physical Environments"
+title: "What Should a Body Remember? Evolving Local Predictors and Reusing Frozen Motor Skills"
 authors:
   - name: "xiaojintesha2019"
-version: "0.1.0"
+version: "0.2.0"
 license: MIT
 date-released: 2026-12-17
 repository-code: "https://github.com/xiaojintesha2019/fakeboy"

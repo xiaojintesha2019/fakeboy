@@ -1,108 +1,48 @@
-<svg width="1280" height="1080" viewBox="0 0 1280 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
-<title id="t">Fakeboy implementation, three experimental branches and feedback</title>
-<desc id="d">Archived evidence is used for local model selection. Push-T planning and sensor-based control have separate implementations. Only the guarded branch uses a runtime veto.</desc>
-<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path fill="#476274" d="M0 0L6 3L0 6Z"/></marker></defs>
-<rect width="1280" height="1080" rx="16" fill="#f5f8fa"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#122d42">
-<text x="38" y="51" font-size="29" font-weight="bold">FAKEBOY   /   How a prediction becomes an action</text>
-<text x="38" y="84" font-size="21">Read each branch left to right. The branches share a research question and have separate weights.</text>
-<text x="38" y="136" font-size="20" fill="#246c74" font-weight="bold" letter-spacing="1.3">01   LOCAL ADAPTATION</text>
-<rect x="36" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="36" y="155" width="284" height="5" fill="#246c74"/>
- <text x="48" y="190" font-size="21" font-weight="bold">Observe a change</text>
- <text x="48" y="218" font-size="17.5">State, action, outcome</text><text x="48" y="242" font-size="17.5">Separate fit and validation sets</text>
- <text x="48" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">piecewise.py</text>
-<path d="M320 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="343" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="343" y="155" width="284" height="5" fill="#246c74"/>
- <text x="355" y="190" font-size="21" font-weight="bold">Propose a unit</text>
- <text x="355" y="218" font-size="17.5">Cluster persistent residuals</text><text x="355" y="242" font-size="17.5">Parallel or serial candidate</text>
- <text x="355" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">growth.py</text>
-<path d="M627 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="650" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="650" y="155" width="284" height="5" fill="#246c74"/>
- <text x="662" y="190" font-size="21" font-weight="bold">Learn locally</text>
- <text x="662" y="218" font-size="17.5">Detached neighbor messages</text><text x="662" y="242" font-size="17.5">GRU and prediction head</text>
- <text x="662" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">model.py</text>
-<path d="M934 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="957" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="957" y="155" width="284" height="5" fill="#246c74"/>
- <text x="969" y="190" font-size="21" font-weight="bold">Select or revert</text>
- <text x="969" y="218" font-size="17.5">Check new and retained tasks</text><text x="969" y="242" font-size="17.5">Admit, reject or roll back</text>
- <text x="969" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">growth.py</text>
-<path d="M1110 291v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
- <rect x="430" y="299" width="420" height="26" fill="#f5f8fa"/><text x="640" y="319" font-size="17" fill="#476274" text-anchor="middle">Next training window and retained examples</text>
-<text x="38" y="370" font-size="20" fill="#2f568c" font-weight="bold" letter-spacing="1.3">02   PUSH-T    /    ACTIVE PARAMETERS IN THE MANUAL DUAL CONTROLLER</text>
-<rect x="36" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="36" y="389" width="284" height="5" fill="#2f568c"/>
- <text x="48" y="424" font-size="21" font-weight="bold">Encode two images</text>
- <text x="48" y="452" font-size="17.5">RGB masks and moments</text><text x="48" y="476" font-size="17.5">6 values per frame</text>
- <text x="48" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">moments.py</text>
-<path d="M320 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="343" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="343" y="389" width="284" height="5" fill="#2f568c"/>
- <text x="355" y="424" font-size="21" font-weight="bold">Predict contact</text>
- <text x="355" y="452" font-size="17.5">Linear motor  ·  22</text><text x="355" y="476" font-size="17.5">Three experts  ·  15,177</text>
- <text x="355" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">central/specialists.py</text>
-<path d="M627 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="650" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="650" y="389" width="284" height="5" fill="#2f568c"/>
- <text x="662" y="424" font-size="21" font-weight="bold">Weight proposals</text>
- <text x="662" y="452" font-size="17.5">Router  ·  3,459</text><text x="662" y="476" font-size="17.5">Advisor  ·  10,952</text>
- <text x="662" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">dual/controller.py</text>
-<path d="M934 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="957" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="957" y="389" width="284" height="5" fill="#2f568c"/>
- <text x="969" y="424" font-size="21" font-weight="bold">Search and execute</text>
- <text x="969" y="452" font-size="17.5">300 × 30 plans per cycle</text><text x="969" y="476" font-size="17.5">Reobserve after 25 steps</text>
- <text x="969" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">benchmarks/evaluate.py</text>
-<path d="M1110 525v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
- <rect x="430" y="533" width="420" height="26" fill="#f5f8fa"/><text x="640" y="553" font-size="17" fill="#476274" text-anchor="middle">Feedback from the next image</text>
-<text x="38" y="604" font-size="20" fill="#006b5e" font-weight="bold" letter-spacing="1.3">03   STATE CONTROL    /    SKILL LEARNING AND DEPLOYMENT</text>
-<rect x="36" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="36" y="623" width="284" height="5" fill="#006b5e"/>
- <text x="48" y="658" font-size="21" font-weight="bold">Distill experience</text>
- <text x="48" y="686" font-size="17.5">Local fits and feedback gains</text><text x="48" y="710" font-size="17.5">Aggregate across sources</text>
- <text x="48" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">skill.py + experience.py</text>
-<path d="M320 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="343" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="343" y="623" width="284" height="5" fill="#006b5e"/>
- <text x="355" y="658" font-size="21" font-weight="bold">Generate a skill</text>
- <text x="355" y="686" font-size="17.5">80 feedback probes</text><text x="355" y="710" font-size="17.5">175 inverse models tested</text>
- <text x="355" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">knowledge.py</text>
-<path d="M627 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="650" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="650" y="623" width="284" height="5" fill="#006b5e"/>
- <text x="662" y="658" font-size="21" font-weight="bold">Check constraints</text>
- <text x="662" y="686" font-size="17.5">Rotation and response</text><text x="662" y="710" font-size="17.5">Interlock and output limits</text>
- <text x="662" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">constraints.py</text>
-<path d="M934 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="957" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="957" y="623" width="284" height="5" fill="#006b5e"/>
- <text x="969" y="658" font-size="21" font-weight="bold">Apply or inhibit</text>
- <text x="969" y="686" font-size="17.5">One bounded command</text><text x="969" y="710" font-size="17.5">Record the next state</text>
- <text x="969" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">knowledge_eval.py</text>
-<path d="M1110 759v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
- <rect x="430" y="767" width="420" height="26" fill="#f5f8fa"/><text x="640" y="787" font-size="17" fill="#476274" text-anchor="middle">Measured response and local error</text>
-<text x="38" y="838" font-size="20" fill="#814722" font-weight="bold" letter-spacing="1.3">04   WHAT IS MEASURED    /    SEPARATE TESTS</text>
-<rect x="36" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="36" y="857" width="284" height="5" fill="#814722"/>
- <text x="48" y="892" font-size="21" font-weight="bold">Evolution</text>
- <text x="48" y="920" font-size="17.5">New unit vs fixed capacity</text><text x="48" y="944" font-size="17.5">Multi-step error and reach</text>
- <text x="48" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">results/summary.json</text>
-<rect x="343" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="343" y="857" width="284" height="5" fill="#814722"/>
- <text x="355" y="892" font-size="21" font-weight="bold">Decision quality</text>
- <text x="355" y="920" font-size="17.5">Advice on vs off</text><text x="355" y="944" font-size="17.5">Pair by starting condition</text>
- <text x="355" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">review/audit/</text>
-<rect x="650" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="650" y="857" width="284" height="5" fill="#814722"/>
- <text x="662" y="892" font-size="21" font-weight="bold">Transfer</text>
- <text x="662" y="920" font-size="17.5">Frozen vs remapped</text><text x="662" y="944" font-size="17.5">Identify axes from probes</text>
- <text x="662" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">transfer_eval.py</text>
-<rect x="957" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
- <rect x="957" y="857" width="284" height="5" fill="#814722"/>
- <text x="969" y="892" font-size="21" font-weight="bold">Safety boundary</text>
- <text x="969" y="920" font-size="17.5">Counterexamples and faults</text><text x="969" y="944" font-size="17.5">Test all 64 input patterns</text>
- <text x="969" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">constraint_eval.py</text>
-<text x="38" y="1044" font-size="19" fill="#476274">Weights exclude search, manually specified features, runtime state and experiment-only controls.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1184" viewBox="0 0 1280 1184" role="img"><title>Functional anatomy of Fakeboy. Separate experiments mapped to a human balancing reflex.</title>
+<defs>
+<linearGradient id="body"><stop stop-color="#bd9b78"/><stop offset=".45" stop-color="#f7eddb"/><stop offset="1" stop-color="#e4ceb1"/></linearGradient>
+<linearGradient id="tendon"><stop stop-color="#eed2b2"/><stop offset=".5" stop-color="#ad4e37"/><stop offset="1" stop-color="#cf8562"/></linearGradient>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#825733" opacity=".28" d="M0 0V5"/></pattern>
+<marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#126b65" d="M0 0L6 3 0 6Z"/></marker>
+<marker id="rust" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#b14529" d="M0 0L6 3 0 6Z"/></marker>
+</defs><rect width="100%" height="100%" fill="#fffdf8"/>
+<g font-family="Arial, sans-serif" fill="#1e3435"><path stroke="#d9d4c8" stroke-dasharray="4 8" d="M640 66V1137M321 571H970"/><ellipse cx="637" cy="574" rx="260" ry="423" fill="none" stroke="#ded9cb"/><circle cx="640" cy="232" r="125" fill="none" stroke="#c8d6cc"/><path d="M445 985H880M700 1001L672 1020H730Z" stroke="#766451" stroke-width="2" fill="#dbccb3"/><g transform="translate(621 93)scale(.907)"><g stroke="#624b37" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="url(#body)">
+<!-- Rear arm -->
+<path d="M-40 174Q-75 174 -100 242L-143 309Q-165 324 -182 360L-210 414L-238 440L-245 462L-241 465L-228 447L-239 475L-232 478L-217 453L-224 475L-220 477L-206 451L-208 460Q-203 464 -197 451L-191 422Q-142 381 -121 339L-99 317Q-43 273 -25 227Z"/>
+<path fill="url(#hatch)" d="M-40 174Q-75 174 -100 242L-143 309Q-165 324 -182 360L-210 414L-191 422Q-142 381 -121 339L-99 317Q-43 273 -25 227Z"/>
+<path fill="url(#tendon)" d="M-63 207Q-65 255 -131 321Q-100 249 -63 207ZM-137 326Q-147 369 -197 409Q-175 339 -137 326Z"/>
+<!-- Trailing leg -->
+<path d="M-66 459Q-111 518 -124 589L-153 682Q-164 693 -163 717Q-201 730 -227 781L-270 848Q-292 852 -289 868L-274 899Q-271 938 -242 962Q-206 969 -217 951Q-246 913 -254 871L-240 850Q-175 804 -147 756Q-107 742 -93 701L-26 573L-4 479Z"/>
+<path fill="url(#hatch)" d="M-66 459Q-111 518 -124 589L-153 682Q-164 693 -163 717Q-201 730 -227 781L-270 848L-254 871L-240 850Q-175 804 -147 756Q-107 742 -93 701L-26 573L-4 479Z"/>
+<path fill="url(#tendon)" d="M-72 497Q-56 554 -141 694Q-127 567 -72 497ZM-146 730Q-176 796 -248 841Q-219 749 -146 730Z"/>
+<!-- Head and trunk -->
+<path d="M-65 442Q-92 472 -70 509L-28 544L48 525Q85 490 65 435L47 389Q38 371 50 325L78 253Q99 204 67 170L31 150L30 134L61 140Q77 143 77 127L80 117L78 111L84 107L82 98L95 94Q98 90 88 79L79 64Q80 19 41 8Q-11 -8 -34 27Q-50 57 -29 93L-24 123Q-26 146 -68 165Q-90 183 -77 222L-60 275L-56 330Q-47 369 -65 442Z"/>
+<path fill="url(#hatch)" d="M-22 98Q-7 124 -36 182Q-62 221 -29 332L-44 434Q-21 474 36 514Q-35 557 -70 509Q-92 472 -65 442Q-47 369 -56 330L-60 275L-77 222Q-90 183 -68 165Q-26 146 -24 123Z"/>
+<path d="M79 65L61 66L75 70L67 73M78 111L67 109M72 126L64 130M30 134L12 116M28 85C8 59 1 96 24 102L21 89" fill="none"/>
+<circle cx="71" cy="69" r="2.4" fill="#273e3c"/>
+<!-- cortex -->
+<path fill="#dea27a" d="M-18 79C-35 75 -39 43 -23 38C-23 23 -8 14 3 17C16 4 36 11 42 15C60 14 73 36 66 44Q77 61 49 64Q25 81 10 72L-3 85Z"/>
+<path fill="none" stroke="#874d35" stroke-width="2.3" d="M-30 56Q-9 68 -8 51Q-6 42 8 46Q24 51 13 66M-22 38Q2 36 1 18M-10 38Q-10 24 9 28Q16 26 21 14M30 11Q21 21 27 36Q33 48 22 58M42 15Q35 34 52 32Q67 29 57 44Q42 46 47 62M-25 70Q-7 72 0 57M39 56Q32 45 40 32M43 21L49 24M63 52L53 55"/>
+<path fill="#bc7151" d="M-21 83Q-21 70 1 77Q19 95 -8 96Q-18 95 -21 83Z"/>
+<path d="M-17 81L3 84M-15 87L2 90M-9 96L-12 140" fill="none"/>
+<!-- rib cage and pelvic ring -->
+<g fill="none" stroke="#a57b50" stroke-width="3">
+<path d="M-30 189Q45 166 61 216Q42 205 -30 199"/><path d="M-30 203Q43 180 59.4 229Q40 220 -30 213"/><path d="M-30 217Q41 194 57.8 242Q38 235 -30 227"/><path d="M-30 231Q39 208 56.2 255Q36 250 -30 241"/><path d="M-30 245Q37 222 54.6 268Q34 265 -30 255"/><path d="M-30 259Q35 236 53 281Q32 280 -30 269"/><path d="M-30 273Q33 250 51.4 294Q30 295 -30 283"/><path d="M-30 287Q31 264 49.8 307Q28 310 -30 297"/><path d="M-30 301Q29 278 48.2 320Q26 325 -30 311"/>
+</g><path stroke="#80603d" fill="none" d="M-25 162Q5 158 61 196M-32 211L-56 181L-68 224L-35 272Z M-49 370L-14 391L30 382 M-55 422Q-10 399 15 444Q23 394 53 411L48 473L-7 502L-55 471Z"/>
+<!-- spine -->
+<g fill="#f6eacf" stroke="#976e46"><rect x="-22" y="115" width="16" height="11" rx="3"/><rect x="-24.47403959254523" y="127.7" width="16" height="11" rx="3"/><rect x="-26.794255386042032" y="140.4" width="16" height="11" rx="3"/><rect x="-28.81638760023334" y="153.1" width="16" height="11" rx="3"/><rect x="-30.414709848078964" y="165.8" width="16" height="11" rx="3"/><rect x="-31.489846193555863" y="178.5" width="16" height="11" rx="3"/><rect x="-31.974949866040546" y="191.2" width="16" height="11" rx="3"/><rect x="-31.83985946873937" y="203.89999999999998" width="16" height="11" rx="3"/><rect x="-31.092974268256818" y="216.6" width="16" height="11" rx="3"/><rect x="-29.780731968879213" y="229.3" width="16" height="11" rx="3"/><rect x="-27.984721441039564" y="242" width="16" height="11" rx="3"/><rect x="-25.816609920523316" y="254.7" width="16" height="11" rx="3"/><rect x="-23.41120008059867" y="267.4" width="16" height="11" rx="3"/><rect x="-20.918048654698914" y="280.1" width="16" height="11" rx="3"/><rect x="-18.4921677231038" y="292.79999999999995" width="16" height="11" rx="3"/><rect x="-16.284386812576564" y="305.5" width="16" height="11" rx="3"/><rect x="-14.431975046920718" y="318.2" width="16" height="11" rx="3"/><rect x="-13.050106417714165" y="330.9" width="16" height="11" rx="3"/><rect x="-12.22469882334903" y="343.6" width="16" height="11" rx="3"/><rect x="-12.00707211024622" y="356.29999999999995" width="16" height="11" rx="3"/><rect x="-12.410757253368615" y="369" width="16" height="11" rx="3"/><rect x="-13.41065506573408" y="381.7" width="16" height="11" rx="3"/><rect x="-14.944596744296081" y="394.4" width="16" height="11" rx="3"/><rect x="-16.917209225007415" y="407.09999999999997" width="16" height="11" rx="3"/><rect x="-19.20584501801074" y="419.79999999999995" width="16" height="11" rx="3"/><rect x="-21.66820783452443" y="432.5" width="16" height="11" rx="3"/></g>
+<!-- supporting leg -->
+<path d="M-34 502Q-39 578 26 680L29 709Q31 728 44 737Q30 770 48 829L75 934L70 962Q68 982 88 983L121 978L164 982Q201 983 180 965Q134 957 101 930Q108 803 98 759L92 723Q108 709 96 679L75 588Q72 533 57 477Q1 450 -34 502Z"/>
+<path fill="url(#tendon)" d="M-19 495Q65 494 63 676Q-1 603 -19 495ZM52 500Q88 539 91 685Q59 632 52 500ZM51 737Q31 794 79 904Q90 782 51 737ZM84 737Q114 771 93 907Q71 800 84 737Z"/>
+<g stroke="#ffddbd" fill="none" stroke-width="1.15"><path d="M-14 502 Q8 586 58 664M50 748 Q38 785 78 891"/><path d="M-8 505 Q14 586 58.35 664M50.8 748 Q43 785 78 891"/><path d="M-2 508 Q20 586 58.7 664M51.6 748 Q48 785 78 891"/><path d="M4 511 Q26 586 59.05 664M52.4 748 Q53 785 78 891"/><path d="M10 514 Q32 586 59.4 664M53.2 748 Q58 785 78 891"/><path d="M16 517 Q38 586 59.75 664M54 748 Q63 785 78 891"/><path d="M22 520 Q44 586 60.1 664M54.8 748 Q68 785 78 891"/><path d="M28 523 Q50 586 60.45 664M55.6 748 Q73 785 78 891"/><path d="M34 526 Q56 586 60.8 664M56.4 748 Q78 785 78 891"/></g>
+<path fill="#f4e5cc" d="M88 681Q109 692 86 714Q67 697 88 681Z"/><path d="M93 913L92 942L139 963M77 937L81 961L91 969M161 968L168 980" fill="none"/>
+<!-- shoulder and hand -->
+<path d="M44 170Q70 150 99 180L143 258L177 260Q212 256 235 244Q247 236 260 224L279 204Q289 205 285 213L274 228L306 211Q316 211 312 219L286 236L318 226Q324 231 318 235L285 249L312 246Q319 250 309 255L278 264L294 266Q297 274 267 273L241 268L189 291Q136 309 121 293L65 252Q23 207 44 170Z"/>
+<path fill="url(#tendon)" d="M41 184Q62 153 95 185Q96 204 67 227Q46 224 41 184ZM78 226Q127 218 143 278Q98 271 78 226ZM148 276Q165 253 225 256Q185 285 148 276Z"/>
+<path d="M84 250L127 287L150 294M166 274L241 258L268 244M244 253Q267 249 273 229M277 236L262 253L286 261" fill="none"/>
+<!-- descending and ascending pathways -->
+<g fill="none" stroke="#066761" stroke-width="5"><path d="M19 36C-9 49 21 95 -17 141C-54 236 -25 285 -22 336Q-12 442 1 481L51 628L54 722L66 805L84 927L111 965"/>
+<path d="M-24 192Q-85 226 -125 325L-203 419M-14 435Q-116 590 -131 716L-265 864M-28 184Q69 167 87 223L145 281L244 257" stroke-width="3.8"/></g>
+<path d="M126 968Q83 934 87 831Q89 729 73 671L14 482Q-7 414 -11 338T-13 183Q-6 111 12 91L49 45" fill="none" stroke="#b14529" stroke-dasharray="6 5" stroke-width="3.3"/>
+<g stroke="#006f69" stroke-width="2" fill="none"><path d="M-29 186l-11 9m14 -8q18 -6 35 12"/><path d="M-29 207l-12 9m14 -8q18 -6 37 12"/><path d="M-29 228l-13 9m14 -8q18 -6 39 12"/><path d="M-29 249l-14 9m14 -8q18 -6 41 12"/><path d="M-29 270l-15 9m14 -8q18 -6 43 12"/><path d="M-29 291l-16 9m14 -8q18 -6 45 12"/><path d="M-29 312l-17 9m14 -8q18 -6 47 12"/><path d="M-29 333l-18 9m14 -8q18 -6 49 12"/><path d="M68 813L53 786M67 814L78 852M17 533L45 562M-124 702L-140 678M-182 776L-211 791M107 965L149 969M237 259L270 245M241 259L273 261"/></g>
+</g></g><path d="M683 156L402 122H338" fill="none" stroke="#08655f" stroke-width="1.6"/><circle cx="683" cy="156" r="6" stroke="white" stroke-width="2" fill="#08655f"/><g transform="translate(28 90)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#08655f">01   /   Sensory feedback</text><path d="M0 32H304" stroke="#08655f"/><text font-size="19.5" font-weight="bold" y="62">State and image encoders</text><text font-size="18" y="91">RGB moments or measured state</text><text font-size="18" y="116">Recover velocity from history</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">moments.py   ·   partial_bench.py</text></g><path d="M639 125L840 122H934" fill="none" stroke="#a74127" stroke-width="1.6"/><circle cx="639" cy="125" r="6" stroke="white" stroke-width="2" fill="#a74127"/><g transform="translate(934 90)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#a74127">02   /   Motor planning</text><path d="M0 32H304" stroke="#a74127"/><text font-size="19.5" font-weight="bold" y="62">Advisor and forward router</text><text font-size="18" y="91">Propose intermediate waypoints</text><text font-size="18" y="116">Score contact and choose a plan</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">dual/controller.py   ·   routing.py</text></g><path d="M754 348L856 437H934" fill="none" stroke="#a74127" stroke-width="1.6"/><circle cx="754" cy="348" r="6" stroke="white" stroke-width="2" fill="#a74127"/><g transform="translate(934 405)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#a74127">03   /   Skill memory</text><path d="M0 32H304" stroke="#a74127"/><text font-size="19.5" font-weight="bold" y="62">Context and retrieval</text><text font-size="18" y="91">Recall a gain or fit a correction</text><text font-size="18" y="116">Test evidence across sources</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">experience.py   ·   knowledge.py</text></g><path d="M600 363L415 375H338" fill="none" stroke="#08655f" stroke-width="1.6"/><circle cx="600" cy="363" r="6" stroke="white" stroke-width="2" fill="#08655f"/><g transform="translate(28 343)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#08655f">04   /   Local prediction</text><path d="M0 32H304" stroke="#08655f"/><text font-size="19.5" font-weight="bold" y="62">Neighbors and residuals</text><text font-size="18" y="91">Fit a private predictor per unit</text><text font-size="18" y="116">Learn which messages help</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">model.py   ·   springs.py</text></g><path d="M613 492L388 622H338" fill="none" stroke="#08655f" stroke-width="1.6"/><circle cx="613" cy="492" r="6" stroke="white" stroke-width="2" fill="#08655f"/><g transform="translate(28 590)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#08655f">05   /   Reflex control</text><path d="M0 32H304" stroke="#08655f"/><text font-size="19.5" font-weight="bold" y="62">Rapid feedback pathways</text><text font-size="18" y="91">Distill action choices locally</text><text font-size="18" y="116">Validate before fast dispatch</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">muscle.py   ·   skill.py</text></g><path d="M657 616L829 684H934" fill="none" stroke="#a74127" stroke-width="1.6"/><circle cx="657" cy="616" r="6" stroke="white" stroke-width="2" fill="#a74127"/><g transform="translate(934 652)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#a74127">06   /   Muscle response</text><path d="M0 32H304" stroke="#a74127"/><text font-size="19.5" font-weight="bold" y="62">Activation and fatigue</text><text font-size="18" y="91">Generate opposing tensions</text><text font-size="18" y="116">Measure work and recovery</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">muscle.py   ·   advance()</text></g><path d="M504 753L381 873H338" fill="none" stroke="#08655f" stroke-width="1.6"/><circle cx="504" cy="753" r="6" stroke="white" stroke-width="2" fill="#08655f"/><g transform="translate(28 841)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#08655f">07   /   Structural change</text><path d="M0 32H304" stroke="#08655f"/><text font-size="19.5" font-weight="bold" y="62">Variation and retention</text><text font-size="18" y="91">Split, test, merge or roll back</text><text font-size="18" y="116">Preserve useful computations</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">growth.py   ·   evolve.py</text></g><path d="M708 960L833 915H934" fill="none" stroke="#a74127" stroke-width="1.6"/><circle cx="708" cy="960" r="6" stroke="white" stroke-width="2" fill="#a74127"/><g transform="translate(934 883)"><rect width="316" height="170" x="-3" y="-8" fill="#fffdf8"/><text font-size="22" y="18" font-weight="bold" fill="#a74127">08   /   Contact and limits</text><path d="M0 32H304" stroke="#a74127"/><text font-size="19.5" font-weight="bold" y="62">Execution and veto</text><text font-size="18" y="91">Reject inconsistent observations</text><text font-size="18" y="116">Inhibit forbidden commands</text><text y="147" font-size="16.5" fill="#65665c" font-family="Consolas,monospace">constraints.py   ·   bridge.py</text></g><path d="M32 1074H1248" stroke="#adac9e"/><g font-size="20" font-weight="bold" fill="#106560"><text x="36" y="1110">Action loop</text><text x="36" y="1152">Learning loop</text></g><g font-size="20"><text x="225" y="1110">Sense → predict → propose → check → act → measure the outcome → sense again</text><text x="225" y="1152">Collect errors → propose a unit or skill → validate → retain or revert → update memory</text></g></g></svg>

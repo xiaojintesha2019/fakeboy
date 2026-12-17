@@ -1,0 +1,2026 @@
+[
+  {
+    "seed": 53,
+    "events": [
+      {
+        "event": "commit",
+        "threshold": 0.005808132118545473,
+        "recent": [
+          0.03420603647828102,
+          0.034119658172130585,
+          0.035454198718070984
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.0054948823526501656,
+            "gain": 0.8403141651744827,
+            "forgetting": 0.0,
+            "score": 0.8153141651744826,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.006094543728977442,
+            "gain": 0.8228875086337368,
+            "forgetting": 0.0,
+            "score": 0.7878875086337368,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31786986408935,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.332114793993156,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.3286163832266,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.3313989586909,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                1,
+                -1,
+                -1
+              ],
+              "parent": "unit_1",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.3796846568584442,
+                1.0002999305725098
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.245
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2510905019682392
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.2600698476147202
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.268943739804665
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.24668368901889673
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2676862157333735
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2500169740226938
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.2591301630807748
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2616611915612932
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2708145075292873
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.03441058099269867,
+        "selected": "parallel"
+      },
+      {
+        "event": "commit",
+        "threshold": 0.006628541741520166,
+        "recent": [
+          0.036881886422634125,
+          0.03739682212471962,
+          0.03551885858178139
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.00537355151027441,
+            "gain": 0.8556283265397141,
+            "forgetting": 0.0,
+            "score": 0.8356283265397141,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.005234177689999342,
+            "gain": 0.8593728950306259,
+            "forgetting": 0.0,
+            "score": 0.8293728950306258,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31786986408935,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.332114793993156,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.3286163832266,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.331398958690897,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                1,
+                -1,
+                -1
+              ],
+              "parent": "unit_1",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.3796846568584442,
+                1.0002999305725098
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.9999271631240845,
+                0.3799452781677246
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.245
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2510905019682392
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.2600698476147202
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.268943739804665
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.24668368901889673
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2676862157333735
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2500169740226938
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.2591301630807748
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2616611915612932
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2708145075292873
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.03722026199102402,
+        "selected": "parallel"
+      },
+      {
+        "event": "observe",
+        "threshold": 0.007049072883091867,
+        "recent": [
+          0.0044572800397872925,
+          0.004287878051400185,
+          0.00420090276747942
+        ],
+        "candidates": [],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31786986408935,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.332114793993156,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.3286163832266,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.331398958690897,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                1,
+                -1,
+                -1
+              ],
+              "parent": "unit_1",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.3796846568584442,
+                1.0002999305725098
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.9999271631240845,
+                0.3799452781677246
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.245
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2510905019682392
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.2600698476147202
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.268943739804665
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.24668368901889673
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2676862157333735
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2500169740226938
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.2591301630807748
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2616611915612932
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2708145075292873
+            ]
+          ]
+        }
+      }
+    ],
+    "phases": [
+      {
+        "condition": "B",
+        "before": 0.03502001613378525,
+        "units": 5,
+        "fixed": {
+          "A": 0.011554049327969551,
+          "B": 0.004995946306735277,
+          "C": 0.034425124526023865
+        },
+        "growth": {
+          "A": 0.004605894908308983,
+          "B": 0.00528836390003562,
+          "C": 0.03528987988829613
+        }
+      },
+      {
+        "condition": "C",
+        "before": 0.03528987988829613,
+        "units": 6,
+        "fixed": {
+          "A": 0.010753353126347065,
+          "B": 0.01316120009869337,
+          "C": 0.005234214477241039
+        },
+        "growth": {
+          "A": 0.004605894908308983,
+          "B": 0.00528836390003562,
+          "C": 0.0057433973997831345
+        }
+      },
+      {
+        "condition": "A",
+        "before": 0.004605894908308983,
+        "units": 6,
+        "fixed": {
+          "A": 0.0045076534152030945,
+          "B": 0.012385046109557152,
+          "C": 0.012467540800571442
+        },
+        "growth": {
+          "A": 0.004605894908308983,
+          "B": 0.00528836390003562,
+          "C": 0.0057433973997831345
+        }
+      }
+    ],
+    "controls": {
+      "frozen": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.019320311024785042,
+          "work_j": 0.1618541181087494,
+          "final_fatigue": 0.31315627694129944
+        },
+        "B": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.07589143514633179,
+          "work_j": 0.11753828078508377,
+          "final_fatigue": 0.3339759111404419
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.12644192576408386,
+          "work_j": 0.1279643326997757,
+          "final_fatigue": 0.3571769893169403
+        }
+      },
+      "fixed": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.01931772008538246,
+          "work_j": 0.16191117465496063,
+          "final_fatigue": 0.31311938166618347
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.043524160981178284,
+          "work_j": 0.11304596811532974,
+          "final_fatigue": 0.33477696776390076
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.059479955583810806,
+          "work_j": 0.11827509850263596,
+          "final_fatigue": 0.3560539186000824
+        }
+      },
+      "growth": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.019320311024785042,
+          "work_j": 0.1618541181087494,
+          "final_fatigue": 0.31315627694129944
+        },
+        "B": {
+          "success": 0.8333333134651184,
+          "falls": 0,
+          "mean_abs_angle": 0.05644592270255089,
+          "work_j": 0.10477381199598312,
+          "final_fatigue": 0.28425684571266174
+        },
+        "C": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.045725561678409576,
+          "work_j": 0.1024365946650505,
+          "final_fatigue": 0.2766137421131134
+        }
+      },
+      "fast": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.019664576277136803,
+          "work_j": 0.16089467704296112,
+          "final_fatigue": 0.3153505027294159
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.054948966950178146,
+          "work_j": 0.10333146899938583,
+          "final_fatigue": 0.28405824303627014
+        },
+        "C": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.05020461603999138,
+          "work_j": 0.10169128328561783,
+          "final_fatigue": 0.2779847979545593
+        }
+      },
+      "dispatch": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.019664576277136803,
+          "work_j": 0.16089467704296112,
+          "final_fatigue": 0.3153505027294159
+        },
+        "B": {
+          "success": 0.8333333134651184,
+          "falls": 0,
+          "mean_abs_angle": 0.05644592270255089,
+          "work_j": 0.10477381199598312,
+          "final_fatigue": 0.28425684571266174
+        },
+        "C": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.05020461603999138,
+          "work_j": 0.10169128328561783,
+          "final_fatigue": 0.2779847979545593
+        }
+      }
+    },
+    "baseline_a": 0.004605894908308983,
+    "fast_mae": 0.008534875698387623,
+    "latency_us": {
+      "fast": 31.3,
+      "growth": 1111.5500000000002,
+      "dispatch_A": 73.5
+    },
+    "validation": {
+      "fast": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "growth": [
+        1.0,
+        0.7604166865348816,
+        1.0
+      ]
+    },
+    "fast_accepted": [
+      [
+        1.00002121925354,
+        0.9997637867927551
+      ],
+      [
+        0.9999606609344482,
+        0.38017481565475464
+      ]
+    ]
+  },
+  {
+    "seed": 67,
+    "events": [
+      {
+        "event": "commit",
+        "threshold": 0.005443593254312873,
+        "recent": [
+          0.04115709289908409,
+          0.03964495286345482,
+          0.04000900313258171
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.004927248228341341,
+            "gain": 0.8826403761156567,
+            "forgetting": 0.0,
+            "score": 0.8576403761156567,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.005777875427156687,
+            "gain": 0.8623797187482143,
+            "forgetting": 0.0,
+            "score": 0.8273797187482143,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.323149941640146,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.30741215490318,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.33440974787154,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.345028155585148,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.379858136177063,
+                0.9999419450759888
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.25940700788144777
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2522863952847046
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.28732052501618766
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2543627021121873
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.2569003878138853
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2508217472617064
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2530284792652259
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.28638496604723673
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2530472086677886
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2583452712304932
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.041984185576438904,
+        "selected": "parallel"
+      },
+      {
+        "event": "commit",
+        "threshold": 0.006662264349870384,
+        "recent": [
+          0.022435544058680534,
+          0.02322683297097683,
+          0.024267321452498436
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.005412478465586901,
+            "gain": 0.7544944679344661,
+            "forgetting": 0.0,
+            "score": 0.734494467934466,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.005013566464185715,
+            "gain": 0.7725887853112476,
+            "forgetting": 0.0,
+            "score": 0.7425887853112476,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.323149941640146,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.30741215490318,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.33440974787154,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.345028155585148,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.379858136177063,
+                0.9999419450759888
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                1,
+                -1,
+                1
+              ],
+              "parent": "unit_2",
+              "kind": "serial",
+              "energy": 13.6,
+              "depth": 1,
+              "prototype": [
+                0.9998698830604553,
+                0.3801169991493225
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.25940700788144777
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2522863952847046
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.28732052501618766
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2543627021121873
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.2569003878138853
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2508217472617064
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2530284792652259
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.28638496604723673
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2530472086677886
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2583452712304932
+            ],
+            [
+              "unit_2",
+              "unit_5",
+              1.0
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.02204625867307186,
+        "selected": "serial"
+      },
+      {
+        "event": "observe",
+        "threshold": 0.005972239305265248,
+        "recent": [
+          0.004111270885914564,
+          0.0052016801200807095,
+          0.004233568906784058
+        ],
+        "candidates": [],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.323149941640146,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.30741215490318,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.33440974787154,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.345028155585148,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.379858136177063,
+                0.9999419450759888
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                1,
+                -1,
+                1
+              ],
+              "parent": "unit_2",
+              "kind": "serial",
+              "energy": 13.6,
+              "depth": 1,
+              "prototype": [
+                0.9998698830604553,
+                0.3801169991493225
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.25940700788144777
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.2522863952847046
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.28732052501618766
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2543627021121873
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.2569003878138853
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.2508217472617064
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.2530284792652259
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.28638496604723673
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.2530472086677886
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2583452712304932
+            ],
+            [
+              "unit_2",
+              "unit_5",
+              1.0
+            ]
+          ]
+        }
+      }
+    ],
+    "phases": [
+      {
+        "condition": "B",
+        "before": 0.04111965000629425,
+        "units": 5,
+        "fixed": {
+          "A": 0.010920124128460884,
+          "B": 0.004953452385962009,
+          "C": 0.025256725028157234
+        },
+        "growth": {
+          "A": 0.00442857202142477,
+          "B": 0.005234979558736086,
+          "C": 0.02351553551852703
+        }
+      },
+      {
+        "condition": "C",
+        "before": 0.02351553551852703,
+        "units": 6,
+        "fixed": {
+          "A": 0.01055757887661457,
+          "B": 0.013880318030714989,
+          "C": 0.005275694653391838
+        },
+        "growth": {
+          "A": 0.00442857202142477,
+          "B": 0.005234979558736086,
+          "C": 0.004788585938513279
+        }
+      },
+      {
+        "condition": "A",
+        "before": 0.00442857202142477,
+        "units": 6,
+        "fixed": {
+          "A": 0.004550795536488295,
+          "B": 0.012823529541492462,
+          "C": 0.012733030132949352
+        },
+        "growth": {
+          "A": 0.00442857202142477,
+          "B": 0.005234979558736086,
+          "C": 0.004788585938513279
+        }
+      }
+    ],
+    "controls": {
+      "frozen": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.0194533783942461,
+          "work_j": 0.15893273055553436,
+          "final_fatigue": 0.3137967884540558
+        },
+        "B": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.08573343604803085,
+          "work_j": 0.12080353498458862,
+          "final_fatigue": 0.34283939003944397
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.09179124981164932,
+          "work_j": 0.11745082587003708,
+          "final_fatigue": 0.3409297466278076
+        }
+      },
+      "fixed": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.018718186765909195,
+          "work_j": 0.15924839675426483,
+          "final_fatigue": 0.31402480602264404
+        },
+        "B": {
+          "success": 0.3541666567325592,
+          "falls": 0,
+          "mean_abs_angle": 0.05387108400464058,
+          "work_j": 0.11545375734567642,
+          "final_fatigue": 0.34191516041755676
+        },
+        "C": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.05202546343207359,
+          "work_j": 0.11133825778961182,
+          "final_fatigue": 0.33637285232543945
+        }
+      },
+      "growth": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.0194533783942461,
+          "work_j": 0.15893273055553436,
+          "final_fatigue": 0.3137967884540558
+        },
+        "B": {
+          "success": 0.90625,
+          "falls": 0,
+          "mean_abs_angle": 0.051803383976221085,
+          "work_j": 0.10284744948148727,
+          "final_fatigue": 0.2800823748111725
+        },
+        "C": {
+          "success": 0.6041666865348816,
+          "falls": 0,
+          "mean_abs_angle": 0.058261603116989136,
+          "work_j": 0.10341047495603561,
+          "final_fatigue": 0.27740612626075745
+        }
+      },
+      "fast": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.02056613378226757,
+          "work_j": 0.16260524094104767,
+          "final_fatigue": 0.3247488737106323
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.052401453256607056,
+          "work_j": 0.10423076152801514,
+          "final_fatigue": 0.28046494722366333
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.061525262892246246,
+          "work_j": 0.10341915488243103,
+          "final_fatigue": 0.27836906909942627
+        }
+      },
+      "dispatch": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.02056613378226757,
+          "work_j": 0.16260524094104767,
+          "final_fatigue": 0.3247488737106323
+        },
+        "B": {
+          "success": 0.90625,
+          "falls": 0,
+          "mean_abs_angle": 0.051803383976221085,
+          "work_j": 0.10284744948148727,
+          "final_fatigue": 0.2800823748111725
+        },
+        "C": {
+          "success": 0.6041666865348816,
+          "falls": 0,
+          "mean_abs_angle": 0.058261603116989136,
+          "work_j": 0.10341047495603561,
+          "final_fatigue": 0.27740612626075745
+        }
+      }
+    },
+    "baseline_a": 0.00442857202142477,
+    "fast_mae": 0.006608465686440468,
+    "latency_us": {
+      "fast": 28.6,
+      "growth": 1039.1,
+      "dispatch_A": 69.0
+    },
+    "validation": {
+      "fast": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "growth": [
+        1.0,
+        0.9166666865348816,
+        0.7083333134651184
+      ]
+    },
+    "fast_accepted": [
+      [
+        0.9999583959579468,
+        0.9998729825019836
+      ]
+    ]
+  },
+  {
+    "seed": 89,
+    "events": [
+      {
+        "event": "commit",
+        "threshold": 0.005545084713958204,
+        "recent": [
+          0.040225692093372345,
+          0.04232550784945488,
+          0.04167638346552849
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.004381251055747271,
+            "gain": 0.8952737121046306,
+            "forgetting": 0.0,
+            "score": 0.8702737121046306,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.005999390501528978,
+            "gain": 0.8565948655154831,
+            "forgetting": 0.0,
+            "score": 0.8215948655154831,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.326552245875845,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31619558962293,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.33767567533109,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.32957648917015,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_2",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.380184531211853,
+                0.9999697208404541
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.27015738144333906
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.25770162473856983
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.25148533033911996
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2604427463237811
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.25875320629177334
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.3168843151334627
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.27696266230148947
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.25558076945521485
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.25289502704716776
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2694638894312578
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.04183525592088699,
+        "selected": "parallel"
+      },
+      {
+        "event": "commit",
+        "threshold": 0.005759155028499663,
+        "recent": [
+          0.01756311021745205,
+          0.01869223266839981,
+          0.01736053265631199
+        ],
+        "candidates": [
+          {
+            "kind": "parallel",
+            "error": 0.0054415008053183556,
+            "gain": 0.6877181263366576,
+            "forgetting": 0.0,
+            "score": 0.6677181263366576,
+            "added": 1
+          },
+          {
+            "kind": "serial",
+            "error": 0.005869562737643719,
+            "gain": 0.6631521128317319,
+            "forgetting": 0.0,
+            "score": 0.6331521128317319,
+            "added": 1
+          }
+        ],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.326552245875845,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31619558962293,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.33767567533109,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.32957648917015,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_2",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.380184531211853,
+                0.9999697208404541
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                1,
+                1,
+                -1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.9993387460708618,
+                0.37974730134010315
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.27015738144333906
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.25770162473856983
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.25148533033911996
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2604427463237811
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.25875320629177334
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.3168843151334627
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.27696266230148947
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.25558076945521485
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.25289502704716776
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2694638894312578
+            ]
+          ]
+        },
+        "group_by": "feedback_shift",
+        "groups": 1,
+        "before": 0.017424965277314186,
+        "selected": "parallel"
+      },
+      {
+        "event": "observe",
+        "threshold": 0.006666597910225391,
+        "recent": [
+          0.004655159544199705,
+          0.005004142411053181,
+          0.004753835499286652
+        ],
+        "candidates": [],
+        "snapshot": {
+          "units": {
+            "unit_0": {
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.326552245875845,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_1": {
+              "position": [
+                -1,
+                -1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 50.31619558962293,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_2": {
+              "position": [
+                -1,
+                -1,
+                1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.33767567533109,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_3": {
+              "position": [
+                -1,
+                1,
+                -1
+              ],
+              "parent": null,
+              "kind": "base",
+              "energy": 30.32957648917015,
+              "depth": 0,
+              "prototype": null,
+              "radius": 0.0
+            },
+            "unit_4": {
+              "position": [
+                -1,
+                1,
+                1
+              ],
+              "parent": "unit_2",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.380184531211853,
+                0.9999697208404541
+              ],
+              "radius": 0.02
+            },
+            "unit_5": {
+              "position": [
+                1,
+                1,
+                -1
+              ],
+              "parent": "unit_3",
+              "kind": "parallel",
+              "energy": 13.6,
+              "depth": 0,
+              "prototype": [
+                0.9993387460708618,
+                0.37974730134010315
+              ],
+              "radius": 0.02
+            }
+          },
+          "edges": [
+            [
+              "unit_1",
+              "unit_0",
+              0.27015738144333906
+            ],
+            [
+              "unit_0",
+              "unit_1",
+              0.25770162473856983
+            ],
+            [
+              "unit_2",
+              "unit_0",
+              0.25148533033911996
+            ],
+            [
+              "unit_0",
+              "unit_2",
+              0.2604427463237811
+            ],
+            [
+              "unit_2",
+              "unit_1",
+              0.25875320629177334
+            ],
+            [
+              "unit_1",
+              "unit_2",
+              0.3168843151334627
+            ],
+            [
+              "unit_3",
+              "unit_0",
+              0.27696266230148947
+            ],
+            [
+              "unit_0",
+              "unit_3",
+              0.25558076945521485
+            ],
+            [
+              "unit_3",
+              "unit_1",
+              0.25289502704716776
+            ],
+            [
+              "unit_1",
+              "unit_3",
+              0.2694638894312578
+            ]
+          ]
+        }
+      }
+    ],
+    "phases": [
+      {
+        "condition": "B",
+        "before": 0.0413343608379364,
+        "units": 5,
+        "fixed": {
+          "A": 0.010848389938473701,
+          "B": 0.004734646528959274,
+          "C": 0.0212542861700058
+        },
+        "growth": {
+          "A": 0.004648478236049414,
+          "B": 0.004771916661411524,
+          "C": 0.01781386323273182
+        }
+      },
+      {
+        "condition": "C",
+        "before": 0.01781386323273182,
+        "units": 6,
+        "fixed": {
+          "A": 0.01146896556019783,
+          "B": 0.012870321981608868,
+          "C": 0.005204056855291128
+        },
+        "growth": {
+          "A": 0.004648478236049414,
+          "B": 0.004771916661411524,
+          "C": 0.0054446374997496605
+        }
+      },
+      {
+        "condition": "A",
+        "before": 0.004648478236049414,
+        "units": 6,
+        "fixed": {
+          "A": 0.0045037465170025826,
+          "B": 0.012057884596288204,
+          "C": 0.011924667283892632
+        },
+        "growth": {
+          "A": 0.004648478236049414,
+          "B": 0.004771916661411524,
+          "C": 0.0054446374997496605
+        }
+      }
+    ],
+    "controls": {
+      "frozen": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.018882453441619873,
+          "work_j": 0.16074125468730927,
+          "final_fatigue": 0.3144491910934448
+        },
+        "B": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.09358203411102295,
+          "work_j": 0.12325436621904373,
+          "final_fatigue": 0.3334561288356781
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.07808386534452438,
+          "work_j": 0.1163279339671135,
+          "final_fatigue": 0.34085071086883545
+        }
+      },
+      "fixed": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.019059352576732635,
+          "work_j": 0.1604689210653305,
+          "final_fatigue": 0.3143220543861389
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.0499027818441391,
+          "work_j": 0.11495649814605713,
+          "final_fatigue": 0.33685293793678284
+        },
+        "C": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.051147039979696274,
+          "work_j": 0.11284547299146652,
+          "final_fatigue": 0.3362007439136505
+        }
+      },
+      "growth": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.018882453441619873,
+          "work_j": 0.16074125468730927,
+          "final_fatigue": 0.3144491910934448
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.051314376294612885,
+          "work_j": 0.10493701696395874,
+          "final_fatigue": 0.2769649624824524
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.06253474950790405,
+          "work_j": 0.10525083541870117,
+          "final_fatigue": 0.2817220389842987
+        }
+      },
+      "fast": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.022195875644683838,
+          "work_j": 0.15849006175994873,
+          "final_fatigue": 0.31282752752304077
+        },
+        "B": {
+          "success": 0.90625,
+          "falls": 0,
+          "mean_abs_angle": 0.05134507268667221,
+          "work_j": 0.10714274644851685,
+          "final_fatigue": 0.28766652941703796
+        },
+        "C": {
+          "success": 0.02083333395421505,
+          "falls": 0,
+          "mean_abs_angle": 0.06395337730646133,
+          "work_j": 0.10241592675447464,
+          "final_fatigue": 0.2767341434955597
+        }
+      },
+      "dispatch": {
+        "A": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.022195875644683838,
+          "work_j": 0.15849006175994873,
+          "final_fatigue": 0.31282752752304077
+        },
+        "B": {
+          "success": 1.0,
+          "falls": 0,
+          "mean_abs_angle": 0.051314376294612885,
+          "work_j": 0.10493701696395874,
+          "final_fatigue": 0.2769649624824524
+        },
+        "C": {
+          "success": 0.0,
+          "falls": 0,
+          "mean_abs_angle": 0.06253474950790405,
+          "work_j": 0.10525083541870117,
+          "final_fatigue": 0.2817220389842987
+        }
+      }
+    },
+    "baseline_a": 0.004648478236049414,
+    "fast_mae": 0.009678368456661701,
+    "latency_us": {
+      "fast": 30.6,
+      "growth": 1055.4,
+      "dispatch_A": 73.65
+    },
+    "validation": {
+      "fast": [
+        1.0,
+        0.9270833134651184,
+        0.0
+      ],
+      "growth": [
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    "fast_accepted": [
+      [
+        0.9998586177825928,
+        0.9997051954269409
+      ]
+    ]
+  }
+]

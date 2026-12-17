@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="463" viewBox="0 0 1200 463" role="img"><title>Antagonists, a one-joint abstraction and the learned shortcut</title>
+<defs>
+<linearGradient id="body"><stop stop-color="#bd9b78"/><stop offset=".45" stop-color="#f7eddb"/><stop offset="1" stop-color="#e4ceb1"/></linearGradient>
+<linearGradient id="tendon"><stop stop-color="#eed2b2"/><stop offset=".5" stop-color="#ad4e37"/><stop offset="1" stop-color="#cf8562"/></linearGradient>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#825733" opacity=".28" d="M0 0V5"/></pattern>
+<marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#126b65" d="M0 0L6 3 0 6Z"/></marker>
+<marker id="rust" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#b14529" d="M0 0L6 3 0 6Z"/></marker>
+</defs><rect width="100%" height="100%" fill="#fffdf8"/>
+<g font-family="Arial, sans-serif" fill="#1e3435"><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 76C98 9 180 30 232 103L456 270Q559 226 679 84L717 18L757 27L761 108Q690 253 512 370Q447 408 376 347L92 206Q24 173 56 76Z" fill="url(#body)" opacity=".54" stroke="#865e44" stroke-width="2"/>
+<g fill="none" stroke="#856846" stroke-width="34"><path d="M124 118L450 318M450 318L720 88"/></g>
+<g fill="none" stroke="#f6ebc8" stroke-width="29"><path d="M124 118L450 318M450 318L720 88"/></g>
+<circle cx="446" cy="318" r="31" fill="#f8eacd" stroke="#775c41" stroke-width="3"/>
+<circle cx="124" cy="118" r="40" fill="#f8eacd" stroke="#775c41" stroke-width="3"/>
+<path d="M119 88Q202 38 316 140T450 269Q300 256 119 88Z" fill="url(#tendon)" stroke="#9d412c" stroke-width="2"/>
+<path d="M96 155Q98 250 290 307Q342 329 413 340Q282 186 96 155Z" fill="#33756c" stroke="#09564e" stroke-width="2"/>
+<g fill="none" stroke="#fff3da" stroke-width="1.8" opacity=".75">
+<path d="M130 88Q210 2 423 257M106 163Q142 272 398 332"/><path d="M130 88Q211.5 17 423 257M106 163Q156 263 398 332"/><path d="M130 88Q213 32 423 257M106 163Q170 254 398 332"/><path d="M130 88Q214.5 47 423 257M106 163Q184 245 398 332"/><path d="M130 88Q216 62 423 257M106 163Q198 236 398 332"/><path d="M130 88Q217.5 77 423 257M106 163Q212 227 398 332"/><path d="M130 88Q219 92 423 257M106 163Q226 218 398 332"/><path d="M130 88Q220.5 107 423 257M106 163Q240 209 398 332"/><path d="M130 88Q222 122 423 257M106 163Q254 200 398 332"/><path d="M130 88Q223.5 137 423 257M106 163Q268 191 398 332"/><path d="M130 88Q225 152 423 257M106 163Q282 182 398 332"/></g>
+<path d="M439 266Q462 281 518 259M397 336L449 350" stroke="#9c7b54" fill="none" stroke-width="8"/>
+<path d="M417 180A128 128 0 0 1 563 221" fill="none" stroke-width="4" stroke="#b14529" marker-end="url(#rust)"/>
+<path d="M565 310A119 119 0 0 1 502 419" fill="none" stroke-width="4" stroke="#126b65" marker-end="url(#end)"/>
+<text font-size="21" x="426" y="152" fill="#a64125">Tension A</text><text font-size="21" x="570" y="379" fill="#09635e">Tension B</text>
+<path d="M84 112Q46 156 92 191L180 254M86 109Q126 38 198 94L243 139" stroke="#b48432" stroke-width="4" fill="none"/>
+<text x="40" y="378" font-size="24" font-weight="bold">One joint, two actuators</text>
+<text x="40" y="409" font-size="20">Opposing forces rotate a shared lever.</text>
+</g>
+<g transform="translate(827 48)">
+<text font-size="25" font-weight="bold">A compressed reflex</text>
+<path d="M0 23H338" stroke="#aaaea1"/>
+<g font-size="21"><text y="64">State + resting force probe</text><text y="115">49 paired action proposals</text><text y="166">Weighted controller output</text><text y="217">Fit the fast policy</text><text y="268">Validate recovery and cost</text>
+<text y="346" fill="#08655f" font-size="41" font-weight="bold">1,069 → 72 µs</text><text y="379">Normal condition only</text></g>
+<path d="M-20 56V260" stroke="#176d65" stroke-width="3"/><g fill="#176d65"><circle cx="-20" cy="56" r="6"/><circle cx="-20" cy="107" r="6"/><circle cx="-20" cy="158" r="6"/><circle cx="-20" cy="209" r="6"/><circle cx="-20" cy="260" r="6"/></g></g></g></svg>
