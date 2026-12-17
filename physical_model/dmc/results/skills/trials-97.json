@@ -1,0 +1,326 @@
+[
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "base",
+    "reward": 96.40892587784755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "base",
+    "reward": 133.00308009266732,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "base",
+    "reward": 54.8679563130931,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "global",
+    "reward": 177.14692268044405,
+    "calls": 14,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "global",
+    "reward": 134.5178776773153,
+    "calls": 9,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "global",
+    "reward": 104.82877994576648,
+    "calls": 7,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "reflex",
+    "reward": 220.8428732658928,
+    "calls": 19,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "reflex",
+    "reward": 156.09698244596922,
+    "calls": 11,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "reflex",
+    "reward": 128.29878616069908,
+    "calls": 9,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "value",
+    "reward": 274.61459729787003,
+    "calls": 18,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "value",
+    "reward": 342.64341190949204,
+    "calls": 22,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "value",
+    "reward": 405.8431860108017,
+    "calls": 27,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "multi",
+    "reward": 266.3898871367577,
+    "calls": 17,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "multi",
+    "reward": 473.46995628550656,
+    "calls": 22,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "multi",
+    "reward": 464.01732966839086,
+    "calls": 29,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97300,
+    "mode": "transfer",
+    "reward": 189.35581485869102,
+    "calls": 11,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97301,
+    "mode": "transfer",
+    "reward": 115.94597806825688,
+    "calls": 8,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-balance",
+    "seed": 97,
+    "case": 97302,
+    "mode": "transfer",
+    "reward": 129.10463277881985,
+    "calls": 12,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "base",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "base",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "base",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "global",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "global",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "global",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "reflex",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "reflex",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "reflex",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "value",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "value",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "value",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "multi",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "multi",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "multi",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97300,
+    "mode": "transfer",
+    "reward": 189.13815063278486,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97301,
+    "mode": "transfer",
+    "reward": 173.62196940175755,
+    "calls": 0,
+    "rejected": 0
+  },
+  {
+    "task": "cartpole-swingup",
+    "seed": 97,
+    "case": 97302,
+    "mode": "transfer",
+    "reward": 164.4030538631715,
+    "calls": 0,
+    "rejected": 0
+  }
+]

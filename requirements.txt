@@ -1,0 +1,19 @@
+# Python 3.11. Compact demo needs only NumPy.
+numpy==2.4.6
+scipy==1.17.1
+torch==2.4.1
+torchvision==0.19.1
+h5py==3.16.0
+hdf5plugin==7.1.0
+gymnasium==1.2.3
+dm-control==1.0.54
+mujoco==4.2.0
+imageio==2.38.2
+packaging
+pygame==2.6.1
+pymunk==7.2.0
+shapely==2.1.2
+opencv-python-headless==4.11.0.86
+einops==0.8.1
+loguru==0.7.3
+zstandard==0.24.0

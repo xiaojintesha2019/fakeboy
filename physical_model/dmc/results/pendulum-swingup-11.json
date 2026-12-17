@@ -1,0 +1,81 @@
+{
+  "task": "pendulum-swingup",
+  "seed": 11,
+  "cases": [
+    11100,
+    11101,
+    11102
+  ],
+  "growth": [
+    {
+      "level": 1,
+      "pairs": 6,
+      "eligible": 14,
+      "retained": 4,
+      "before": 0.32023443185883926,
+      "after": 0.12260182128068178
+    },
+    {
+      "level": 2,
+      "pairs": 22,
+      "eligible": 16,
+      "retained": 4,
+      "before": 0.12260182128068178,
+      "after": 0.07144581652946845
+    },
+    {
+      "level": 3,
+      "pairs": 38,
+      "eligible": 16,
+      "retained": 4,
+      "before": 0.07144581652946845,
+      "after": 0.052393124407768894
+    }
+  ],
+  "returns": {
+    "random": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "linear": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quadratic": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recursive": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "errors": {
+    "linear": {
+      "state": 0.08075545246920181,
+      "reward": 0.0
+    },
+    "quadratic": {
+      "state": 0.004888045482700276,
+      "reward": 0.0
+    },
+    "recursive": {
+      "state": 0.02694995790702397,
+      "reward": 0.0
+    }
+  },
+  "rewards_seen": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

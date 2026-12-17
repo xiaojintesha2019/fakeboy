@@ -1,0 +1,1083 @@
+{
+  "verified": 6280,
+  "steps": 204425,
+  "manifest": "8306833d3375883e0ab3f8fa3cbbe6d94cbd01152db41dee985f4ca0b6523159",
+  "main": {
+    "n": 200,
+    "hard": 123,
+    "counts": {
+      "evolved": {
+        "total": [
+          178,
+          177,
+          183
+        ],
+        "pct": 89.667,
+        "hard": [
+          108,
+          106,
+          110
+        ],
+        "hard_pct": 87.805,
+        "first25": [
+          174,
+          175,
+          174
+        ],
+        "outside": 2,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "matched": {
+        "total": [
+          180,
+          182,
+          179
+        ],
+        "pct": 90.167,
+        "hard": [
+          110,
+          110,
+          108
+        ],
+        "hard_pct": 88.889,
+        "first25": [
+          174,
+          176,
+          175
+        ],
+        "outside": 1,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "dual": {
+        "total": [
+          179,
+          176,
+          180
+        ],
+        "pct": 89.167,
+        "hard": [
+          111,
+          108,
+          110
+        ],
+        "hard_pct": 89.16,
+        "first25": [
+          175,
+          170,
+          170
+        ],
+        "outside": 1,
+        "successes_outside": 1,
+        "missing": 6
+      },
+      "off": {
+        "total": [
+          165,
+          163,
+          166
+        ],
+        "pct": 82.333,
+        "hard": [
+          100,
+          102,
+          103
+        ],
+        "hard_pct": 82.656,
+        "first25": [
+          155,
+          154,
+          157
+        ],
+        "outside": 18,
+        "successes_outside": 5,
+        "missing": 6
+      },
+      "pooled": {
+        "total": [
+          183,
+          180,
+          181
+        ],
+        "pct": 90.667,
+        "hard": [
+          111,
+          111,
+          111
+        ],
+        "hard_pct": 90.244,
+        "first25": [
+          174,
+          173,
+          177
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "direct": {
+        "total": [
+          129,
+          139,
+          133
+        ],
+        "pct": 66.833,
+        "hard": [
+          82,
+          90,
+          83
+        ],
+        "hard_pct": 69.106,
+        "first25": [
+          127,
+          133,
+          130
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "line": {
+        "total": [
+          73,
+          73,
+          73
+        ],
+        "pct": 36.5,
+        "hard": [
+          42,
+          42,
+          42
+        ],
+        "hard_pct": 34.146,
+        "first25": [
+          72,
+          72,
+          72
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "full": {
+        "total": [
+          178,
+          176,
+          181
+        ],
+        "pct": 89.167,
+        "hard": [
+          109,
+          107,
+          111
+        ],
+        "hard_pct": 88.618,
+        "first25": [
+          173,
+          169,
+          171
+        ],
+        "outside": 3,
+        "successes_outside": 0,
+        "missing": 6
+      },
+      "zero": {
+        "total": [
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      }
+    },
+    "pairs": {
+      "evolved-matched": {
+        "pp": -0.5,
+        "ci": [
+          -2.5,
+          1.5
+        ],
+        "win": 8,
+        "loss": 12,
+        "tie": 180,
+        "by_seed": [
+          -1.0,
+          -2.5,
+          2.0
+        ]
+      },
+      "dual-off": {
+        "pp": 6.833,
+        "ci": [
+          3.333,
+          10.5
+        ],
+        "win": 31,
+        "loss": 12,
+        "tie": 157,
+        "by_seed": [
+          7.0,
+          6.5,
+          7.0
+        ]
+      },
+      "dual-direct": {
+        "pp": 22.333,
+        "ci": [
+          16.833,
+          28.0
+        ],
+        "win": 67,
+        "loss": 8,
+        "tie": 125,
+        "by_seed": [
+          25.0,
+          18.5,
+          23.5
+        ]
+      },
+      "dual-pooled": {
+        "pp": -1.5,
+        "ci": [
+          -3.333,
+          0.167
+        ],
+        "win": 6,
+        "loss": 12,
+        "tie": 182,
+        "by_seed": [
+          -2.0,
+          -2.0,
+          -0.5
+        ]
+      },
+      "full-dual": {
+        "pp": 0.0,
+        "ci": [
+          -1.0,
+          1.0
+        ],
+        "win": 4,
+        "loss": 3,
+        "tie": 193,
+        "by_seed": [
+          -0.5,
+          0.0,
+          0.5
+        ]
+      },
+      "dual-line": {
+        "pp": 52.667,
+        "ci": [
+          45.5,
+          59.667
+        ],
+        "win": 116,
+        "loss": 6,
+        "tie": 78,
+        "by_seed": [
+          53.0,
+          51.5,
+          53.5
+        ]
+      },
+      "evolved-dual": {
+        "pp": 0.5,
+        "ci": [
+          -1.833,
+          2.833
+        ],
+        "win": 13,
+        "loss": 9,
+        "tie": 178,
+        "by_seed": [
+          -0.5,
+          0.5,
+          1.5
+        ]
+      }
+    }
+  },
+  "long": {
+    "n": 60,
+    "hard": 53,
+    "counts": {
+      "evolved": {
+        "total": [
+          27,
+          31,
+          27
+        ],
+        "pct": 47.222,
+        "hard": [
+          20,
+          24,
+          20
+        ],
+        "hard_pct": 40.252,
+        "first25": [
+          18,
+          25,
+          20
+        ],
+        "outside": 7,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "matched": {
+        "total": [
+          28,
+          33,
+          32
+        ],
+        "pct": 51.667,
+        "hard": [
+          21,
+          26,
+          25
+        ],
+        "hard_pct": 45.283,
+        "first25": [
+          19,
+          25,
+          26
+        ],
+        "outside": 4,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "dual": {
+        "total": [
+          35,
+          31,
+          32
+        ],
+        "pct": 54.444,
+        "hard": [
+          28,
+          24,
+          25
+        ],
+        "hard_pct": 48.428,
+        "first25": [
+          27,
+          25,
+          24
+        ],
+        "outside": 4,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "direct": {
+        "total": [
+          10,
+          10,
+          13
+        ],
+        "pct": 18.333,
+        "hard": [
+          6,
+          6,
+          9
+        ],
+        "hard_pct": 13.208,
+        "first25": [
+          10,
+          10,
+          12
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "line": {
+        "total": [
+          4,
+          4,
+          4
+        ],
+        "pct": 6.667,
+        "hard": [
+          0,
+          0,
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          4,
+          4,
+          4
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "zero": {
+        "total": [
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      }
+    },
+    "pairs": {
+      "evolved-matched": {
+        "pp": -4.444,
+        "ci": [
+          -8.889,
+          0.0
+        ],
+        "win": 5,
+        "loss": 13,
+        "tie": 42,
+        "by_seed": [
+          -1.667,
+          -3.333,
+          -8.333
+        ]
+      },
+      "dual-direct": {
+        "pp": 36.111,
+        "ci": [
+          26.111,
+          46.667
+        ],
+        "win": 31,
+        "loss": 0,
+        "tie": 29,
+        "by_seed": [
+          41.667,
+          35.0,
+          31.667
+        ]
+      },
+      "dual-line": {
+        "pp": 47.778,
+        "ci": [
+          36.667,
+          58.889
+        ],
+        "win": 36,
+        "loss": 0,
+        "tie": 24,
+        "by_seed": [
+          51.667,
+          45.0,
+          46.667
+        ]
+      },
+      "evolved-dual": {
+        "pp": -7.222,
+        "ci": [
+          -15.0,
+          0.556
+        ],
+        "win": 6,
+        "loss": 14,
+        "tie": 40,
+        "by_seed": [
+          -13.333,
+          0.0,
+          -8.333
+        ]
+      }
+    }
+  },
+  "negative": {
+    "n": 50,
+    "hard": 33,
+    "counts": {
+      "evolved": {
+        "total": [
+          45,
+          44,
+          47
+        ],
+        "pct": 90.667,
+        "hard": [
+          29,
+          27,
+          30
+        ],
+        "hard_pct": 86.869,
+        "first25": [
+          43,
+          43,
+          44
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "matched": {
+        "total": [
+          45,
+          45,
+          45
+        ],
+        "pct": 90.0,
+        "hard": [
+          30,
+          28,
+          29
+        ],
+        "hard_pct": 87.879,
+        "first25": [
+          42,
+          42,
+          43
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "dual": {
+        "total": [
+          44,
+          41,
+          42
+        ],
+        "pct": 84.667,
+        "hard": [
+          29,
+          27,
+          28
+        ],
+        "hard_pct": 84.848,
+        "first25": [
+          42,
+          39,
+          39
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "off": {
+        "total": [
+          41,
+          37,
+          42
+        ],
+        "pct": 80.0,
+        "hard": [
+          28,
+          25,
+          28
+        ],
+        "hard_pct": 81.818,
+        "first25": [
+          39,
+          36,
+          41
+        ],
+        "outside": 3,
+        "successes_outside": 2,
+        "missing": 0
+      },
+      "pooled": {
+        "total": [
+          46,
+          43,
+          45
+        ],
+        "pct": 89.333,
+        "hard": [
+          30,
+          28,
+          29
+        ],
+        "hard_pct": 87.879,
+        "first25": [
+          42,
+          42,
+          44
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "direct": {
+        "total": [
+          34,
+          39,
+          38
+        ],
+        "pct": 74.0,
+        "hard": [
+          22,
+          26,
+          25
+        ],
+        "hard_pct": 73.737,
+        "first25": [
+          34,
+          38,
+          37
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "line": {
+        "total": [
+          23,
+          23,
+          23
+        ],
+        "pct": 46.0,
+        "hard": [
+          15,
+          15,
+          15
+        ],
+        "hard_pct": 45.455,
+        "first25": [
+          23,
+          23,
+          23
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "swap": {
+        "total": [
+          0,
+          0,
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0,
+          0,
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0,
+          0,
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 150
+      },
+      "wrong": {
+        "total": [
+          11,
+          8,
+          8
+        ],
+        "pct": 18.0,
+        "hard": [
+          8,
+          5,
+          6
+        ],
+        "hard_pct": 19.192,
+        "first25": [
+          8,
+          7,
+          7
+        ],
+        "outside": 11,
+        "successes_outside": 1,
+        "missing": 0
+      },
+      "full": {
+        "total": [
+          44,
+          42,
+          43
+        ],
+        "pct": 86.0,
+        "hard": [
+          29,
+          27,
+          29
+        ],
+        "hard_pct": 85.859,
+        "first25": [
+          41,
+          40,
+          41
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "zero": {
+        "total": [
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      }
+    },
+    "pairs": {
+      "dual-swap": {
+        "pp": 84.667,
+        "ci": [
+          76.0,
+          92.667
+        ],
+        "win": 47,
+        "loss": 0,
+        "tie": 3,
+        "by_seed": [
+          88.0,
+          82.0,
+          84.0
+        ]
+      },
+      "dual-wrong": {
+        "pp": 66.667,
+        "ci": [
+          54.0,
+          78.0
+        ],
+        "win": 43,
+        "loss": 4,
+        "tie": 3,
+        "by_seed": [
+          66.0,
+          66.0,
+          68.0
+        ]
+      }
+    }
+  },
+  "external": {
+    "n": 20,
+    "hard": 11,
+    "counts": {
+      "evolved": {
+        "total": [
+          17,
+          18,
+          20
+        ],
+        "pct": 91.667,
+        "hard": [
+          9,
+          9,
+          11
+        ],
+        "hard_pct": 87.879,
+        "first25": [
+          17,
+          17,
+          19
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "matched": {
+        "total": [
+          18,
+          18,
+          18
+        ],
+        "pct": 90.0,
+        "hard": [
+          10,
+          9,
+          10
+        ],
+        "hard_pct": 87.879,
+        "first25": [
+          17,
+          18,
+          17
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "dual": {
+        "total": [
+          18,
+          17,
+          17
+        ],
+        "pct": 86.667,
+        "hard": [
+          10,
+          9,
+          9
+        ],
+        "hard_pct": 84.848,
+        "first25": [
+          17,
+          16,
+          16
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "off": {
+        "total": [
+          16,
+          15,
+          15
+        ],
+        "pct": 76.667,
+        "hard": [
+          10,
+          9,
+          9
+        ],
+        "hard_pct": 84.848,
+        "first25": [
+          16,
+          14,
+          14
+        ],
+        "outside": 1,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "pooled": {
+        "total": [
+          19,
+          17,
+          20
+        ],
+        "pct": 93.333,
+        "hard": [
+          11,
+          9,
+          11
+        ],
+        "hard_pct": 93.939,
+        "first25": [
+          17,
+          17,
+          19
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "direct": {
+        "total": [
+          13,
+          17,
+          17
+        ],
+        "pct": 78.333,
+        "hard": [
+          7,
+          10,
+          10
+        ],
+        "hard_pct": 81.818,
+        "first25": [
+          13,
+          16,
+          16
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "line": {
+        "total": [
+          7,
+          7,
+          7
+        ],
+        "pct": 35.0,
+        "hard": [
+          4,
+          4,
+          4
+        ],
+        "hard_pct": 36.364,
+        "first25": [
+          7,
+          7,
+          7
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "swap": {
+        "total": [
+          0,
+          0,
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0,
+          0,
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0,
+          0,
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 60
+      },
+      "wrong": {
+        "total": [
+          3,
+          2,
+          2
+        ],
+        "pct": 11.667,
+        "hard": [
+          1,
+          1,
+          2
+        ],
+        "hard_pct": 12.121,
+        "first25": [
+          3,
+          2,
+          2
+        ],
+        "outside": 4,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "full": {
+        "total": [
+          18,
+          18,
+          18
+        ],
+        "pct": 90.0,
+        "hard": [
+          10,
+          9,
+          10
+        ],
+        "hard_pct": 87.879,
+        "first25": [
+          17,
+          17,
+          17
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      },
+      "lewm": {
+        "total": [
+          20
+        ],
+        "pct": 100.0,
+        "hard": [
+          11
+        ],
+        "hard_pct": 100.0,
+        "first25": [
+          18
+        ],
+        "outside": 1,
+        "successes_outside": 1,
+        "missing": 0
+      },
+      "zero": {
+        "total": [
+          0
+        ],
+        "pct": 0.0,
+        "hard": [
+          0
+        ],
+        "hard_pct": 0.0,
+        "first25": [
+          0
+        ],
+        "outside": 0,
+        "successes_outside": 0,
+        "missing": 0
+      }
+    },
+    "pairs": {
+      "dual-lewm": {
+        "pp": -13.333,
+        "ci": [
+          -26.667,
+          -1.667
+        ],
+        "win": 0,
+        "loss": 4,
+        "tie": 16,
+        "by_seed": [
+          -10.0,
+          -15.0,
+          -15.0
+        ]
+      },
+      "evolved-lewm": {
+        "pp": -8.333,
+        "ci": [
+          -18.333,
+          0.0
+        ],
+        "win": 0,
+        "loss": 3,
+        "tie": 17,
+        "by_seed": [
+          -15.0,
+          -10.0,
+          0.0
+        ]
+      },
+      "matched-lewm": {
+        "pp": -10.0,
+        "ci": [
+          -21.667,
+          -1.667
+        ],
+        "win": 0,
+        "loss": 4,
+        "tie": 16,
+        "by_seed": [
+          -10.0,
+          -10.0,
+          -10.0
+        ]
+      }
+    }
+  }
+}

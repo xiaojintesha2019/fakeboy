@@ -1,0 +1,323 @@
+{
+  "scope": "planar-rotation-v1",
+  "candidates": [
+    {
+      "columns": [
+        1,
+        2
+      ],
+      "norm": 1.0
+    }
+  ],
+  "interlock": {
+    "scope": "sim-drive-v1",
+    "fields": [
+      "trip",
+      "latched",
+      "reset",
+      "positive",
+      "negative",
+      "service"
+    ],
+    "rules": [
+      {
+        "trip": 1,
+        "positive": 1
+      },
+      {
+        "trip": 1,
+        "negative": 1
+      },
+      {
+        "latched": 1,
+        "positive": 1
+      },
+      {
+        "latched": 1,
+        "negative": 1
+      },
+      {
+        "reset": 1,
+        "positive": 1
+      },
+      {
+        "reset": 1,
+        "negative": 1
+      },
+      {
+        "positive": 1,
+        "negative": 1
+      }
+    ],
+    "history": [
+      {
+        "rules": [
+          {
+            "trip": 1,
+            "positive": 1
+          },
+          {
+            "trip": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "positive": 1
+          },
+          {
+            "latched": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "positive": 1
+          },
+          {
+            "reset": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "service": 1
+          },
+          {
+            "positive": 1,
+            "negative": 1
+          },
+          {
+            "positive": 1,
+            "service": 0
+          },
+          {
+            "negative": 1,
+            "service": 1
+          }
+        ],
+        "samples": 16,
+        "over": 6,
+        "miss": 0,
+        "counterexample": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "rules": [
+          {
+            "trip": 1,
+            "positive": 1
+          },
+          {
+            "trip": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "positive": 1
+          },
+          {
+            "latched": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "positive": 1
+          },
+          {
+            "reset": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "service": 1
+          },
+          {
+            "positive": 1,
+            "negative": 1
+          },
+          {
+            "positive": 1,
+            "service": 0
+          }
+        ],
+        "samples": 17,
+        "over": 5,
+        "miss": 0,
+        "counterexample": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rules": [
+          {
+            "trip": 1,
+            "positive": 1
+          },
+          {
+            "trip": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "positive": 1
+          },
+          {
+            "latched": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "positive": 1
+          },
+          {
+            "reset": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "service": 1
+          },
+          {
+            "positive": 1,
+            "negative": 1
+          }
+        ],
+        "samples": 18,
+        "over": 4,
+        "miss": 0,
+        "counterexample": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "rules": [
+          {
+            "trip": 1,
+            "positive": 1
+          },
+          {
+            "trip": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "positive": 1
+          },
+          {
+            "latched": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "positive": 1
+          },
+          {
+            "reset": 1,
+            "negative": 1
+          },
+          {
+            "positive": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "reset": 1,
+            "service": 1
+          }
+        ],
+        "samples": 19,
+        "over": 2,
+        "miss": 0,
+        "counterexample": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "rules": [
+          {
+            "trip": 1,
+            "positive": 1
+          },
+          {
+            "trip": 1,
+            "negative": 1
+          },
+          {
+            "latched": 1,
+            "positive": 1
+          },
+          {
+            "latched": 1,
+            "negative": 1
+          },
+          {
+            "reset": 1,
+            "positive": 1
+          },
+          {
+            "reset": 1,
+            "negative": 1
+          },
+          {
+            "positive": 1,
+            "negative": 1
+          }
+        ],
+        "samples": 20,
+        "over": 0,
+        "miss": 0
+      }
+    ]
+  },
+  "sampled_ids": [
+    24,
+    39,
+    49,
+    54,
+    55,
+    42,
+    5,
+    60,
+    2,
+    40,
+    56,
+    16,
+    63,
+    0,
+    32,
+    31
+  ],
+  "low": [
+    -1.9027202366028177,
+    -0.9999502831168553,
+    -0.999962945250235,
+    -3.985287270257745,
+    -11.550285162184078
+  ],
+  "high": [
+    1.9261064650769812,
+    0.9999998917954829,
+    0.9999735499835934,
+    4.9077516190220045,
+    23.6023411033502
+  ]
+}

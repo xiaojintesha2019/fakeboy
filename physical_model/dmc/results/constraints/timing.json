@@ -1,0 +1,7 @@
+{
+  "task": "pendulum-swingup",
+  "dt": 0.2,
+  "pairs": 792,
+  "false_alarm": 0,
+  "missed": 0
+}

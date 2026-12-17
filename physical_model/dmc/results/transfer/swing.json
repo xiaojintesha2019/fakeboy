@@ -1,0 +1,642 @@
+[
+  {
+    "case": 830000,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 839.8574064431715,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.6710113989152,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.2767058186628,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.1343311690089,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.351171206861,
+    "stable": true
+  },
+  {
+    "case": 830005,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.0810111563612,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.27438701464,
+    "stable": true
+  },
+  {
+    "case": 830007,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.4057485735684,
+    "stable": true
+  },
+  {
+    "case": 830008,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.4593951349893,
+    "stable": true
+  },
+  {
+    "case": 830009,
+    "gain": 1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 840.3954845845128,
+    "stable": true
+  },
+  {
+    "case": 830000,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.028684525386704,
+    "reward": 818.2285847455705,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0294629737999998,
+    "reward": 818.1102641121503,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0293403944020048,
+    "reward": 817.3904824029044,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0290244577446352,
+    "reward": 817.7164130654795,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0291874749696865,
+    "reward": 817.4690119042111,
+    "stable": true
+  },
+  {
+    "case": 830005,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0290608107675778,
+    "reward": 817.7131160309925,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0290840894211508,
+    "reward": 817.3336366526221,
+    "stable": true
+  },
+  {
+    "case": 830007,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0291905308176679,
+    "reward": 817.5390287387141,
+    "stable": true
+  },
+  {
+    "case": 830008,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0292286233367003,
+    "reward": 817.6619783778235,
+    "stable": true
+  },
+  {
+    "case": 830009,
+    "gain": 1.0,
+    "adapt": true,
+    "estimate": 1.0290547692369763,
+    "reward": 817.4726133986816,
+    "stable": true
+  },
+  {
+    "case": 830000,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 108.54753455201316,
+    "stable": false
+  },
+  {
+    "case": 830001,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 135.07284671091386,
+    "stable": false
+  },
+  {
+    "case": 830002,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 107.34936870148087,
+    "stable": false
+  },
+  {
+    "case": 830003,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 109.48278813739381,
+    "stable": false
+  },
+  {
+    "case": 830004,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 108.57675202886051,
+    "stable": false
+  },
+  {
+    "case": 830005,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 109.649162466319,
+    "stable": false
+  },
+  {
+    "case": 830006,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 108.88103402090718,
+    "stable": false
+  },
+  {
+    "case": 830007,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 108.66576915838203,
+    "stable": false
+  },
+  {
+    "case": 830008,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 111.55083879464553,
+    "stable": false
+  },
+  {
+    "case": 830009,
+    "gain": -1.0,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 107.66359054318698,
+    "stable": false
+  },
+  {
+    "case": 830000,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0293929458130904,
+    "reward": 819.8018792039484,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0289628107973319,
+    "reward": 819.5352732816061,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0290467261732459,
+    "reward": 819.7123707294992,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0292197317472114,
+    "reward": 819.6961883529356,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.029130213398611,
+    "reward": 819.7307426025363,
+    "stable": true
+  },
+  {
+    "case": 830005,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.029209574716285,
+    "reward": 819.6922940146051,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0291852439394895,
+    "reward": 819.7366971418724,
+    "stable": true
+  },
+  {
+    "case": 830007,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0291248057822724,
+    "reward": 819.730844240596,
+    "stable": true
+  },
+  {
+    "case": 830008,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0291035326579006,
+    "reward": 819.7146070633358,
+    "stable": true
+  },
+  {
+    "case": 830009,
+    "gain": -1.0,
+    "adapt": true,
+    "estimate": -1.0291958022336076,
+    "reward": 819.7484446712201,
+    "stable": true
+  },
+  {
+    "case": 830000,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 649.6914340334204,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 396.6828147236328,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 239.25989772965298,
+    "stable": false
+  },
+  {
+    "case": 830003,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 611.6836004508448,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 238.71842217633255,
+    "stable": false
+  },
+  {
+    "case": 830005,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 624.416883020968,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 184.48222740954031,
+    "stable": false
+  },
+  {
+    "case": 830007,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 185.6783131992065,
+    "stable": false
+  },
+  {
+    "case": 830008,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 184.52051072285008,
+    "stable": false
+  },
+  {
+    "case": 830009,
+    "gain": 0.7,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 196.61360670227123,
+    "stable": false
+  },
+  {
+    "case": 830000,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7199461474432456,
+    "reward": 711.9292461867518,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7206930058362818,
+    "reward": 690.7059934393355,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7205774146462338,
+    "reward": 563.3117189126237,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7202709758473503,
+    "reward": 140.7732012918699,
+    "stable": false
+  },
+  {
+    "case": 830004,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7204279012236634,
+    "reward": 232.90386851268264,
+    "stable": false
+  },
+  {
+    "case": 830005,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7203080973814227,
+    "reward": 139.5802436212796,
+    "stable": false
+  },
+  {
+    "case": 830006,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7203278113943796,
+    "reward": 171.6941536965723,
+    "stable": false
+  },
+  {
+    "case": 830007,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7204299617129757,
+    "reward": 155.64235243237746,
+    "stable": false
+  },
+  {
+    "case": 830008,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7204667765726112,
+    "reward": 247.0318725379604,
+    "stable": false
+  },
+  {
+    "case": 830009,
+    "gain": 0.7,
+    "adapt": true,
+    "estimate": 0.7202986232811044,
+    "reward": 242.37119002225973,
+    "stable": false
+  },
+  {
+    "case": 830000,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 844.174334462262,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 839.4345726232657,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 842.7473172368775,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 843.5072118275666,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 842.3481860107835,
+    "stable": true
+  },
+  {
+    "case": 830005,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 843.4741157772055,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 843.0352542329484,
+    "stable": true
+  },
+  {
+    "case": 830007,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 841.8320170433869,
+    "stable": true
+  },
+  {
+    "case": 830008,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 841.1788830019083,
+    "stable": true
+  },
+  {
+    "case": 830009,
+    "gain": 1.3,
+    "adapt": false,
+    "estimate": 1.0,
+    "reward": 842.0692051993739,
+    "stable": true
+  },
+  {
+    "case": 830000,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3374183588437112,
+    "reward": 817.841418949394,
+    "stable": true
+  },
+  {
+    "case": 830001,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3382210908562093,
+    "reward": 818.5325926147005,
+    "stable": true
+  },
+  {
+    "case": 830002,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3380911031524696,
+    "reward": 817.8854183035384,
+    "stable": true
+  },
+  {
+    "case": 830003,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3377698847476347,
+    "reward": 817.4757756984552,
+    "stable": true
+  },
+  {
+    "case": 830004,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3379372501782791,
+    "reward": 817.9520390401457,
+    "stable": true
+  },
+  {
+    "case": 830005,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3378038102968925,
+    "reward": 817.4740257948541,
+    "stable": true
+  },
+  {
+    "case": 830006,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3378319669910872,
+    "reward": 817.753840349083,
+    "stable": true
+  },
+  {
+    "case": 830007,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.3379417770375737,
+    "reward": 818.0158247849535,
+    "stable": true
+  },
+  {
+    "case": 830008,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.337980707522236,
+    "reward": 818.1277065935025,
+    "stable": true
+  },
+  {
+    "case": 830009,
+    "gain": 1.3,
+    "adapt": true,
+    "estimate": 1.337803462183659,
+    "reward": 817.9515675942713,
+    "stable": true
+  }
+]

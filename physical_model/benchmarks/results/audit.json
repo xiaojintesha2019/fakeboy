@@ -1,0 +1,389 @@
+[
+  {
+    "task": "tworoom",
+    "n": 800,
+    "hard_count": 12,
+    "results": [
+      {
+        "seed": 11,
+        "method": "feedback",
+        "hits": 47,
+        "hard_hits": 11,
+        "file": "tworoom-feedback-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "fixed",
+        "hits": 20,
+        "hard_hits": 2,
+        "file": "tworoom-fixed-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "growth",
+        "hits": 16,
+        "hard_hits": 2,
+        "file": "tworoom-growth-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "lewm",
+        "hits": 43,
+        "hard_hits": 11,
+        "file": "tworoom-lewm-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "moments-base",
+        "hits": 48,
+        "hard_hits": 10,
+        "file": "tworoom-moments-base-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "moments-fixed",
+        "hits": 47,
+        "hard_hits": 9,
+        "file": "tworoom-moments-fixed-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "moments-growth",
+        "hits": 49,
+        "hard_hits": 11,
+        "file": "tworoom-moments-growth-10.json"
+      },
+      {
+        "seed": 11,
+        "method": "random",
+        "hits": 20,
+        "hard_hits": 4,
+        "file": "tworoom-random-10.json"
+      },
+      {
+        "seed": 23,
+        "method": "feedback",
+        "hits": 46,
+        "hard_hits": 10,
+        "file": "seed23\\tworoom-feedback-10.json"
+      },
+      {
+        "seed": 23,
+        "method": "moments-base",
+        "hits": 48,
+        "hard_hits": 10,
+        "file": "seed23\\tworoom-moments-base-10.json"
+      },
+      {
+        "seed": 23,
+        "method": "moments-fixed",
+        "hits": 49,
+        "hard_hits": 11,
+        "file": "seed23\\tworoom-moments-fixed-10.json"
+      },
+      {
+        "seed": 23,
+        "method": "moments-growth",
+        "hits": 49,
+        "hard_hits": 11,
+        "file": "seed23\\tworoom-moments-growth-10.json"
+      },
+      {
+        "seed": 47,
+        "method": "feedback",
+        "hits": 48,
+        "hard_hits": 11,
+        "file": "seed47\\tworoom-feedback-10.json"
+      },
+      {
+        "seed": 47,
+        "method": "moments-base",
+        "hits": 48,
+        "hard_hits": 10,
+        "file": "seed47\\tworoom-moments-base-10.json"
+      },
+      {
+        "seed": 47,
+        "method": "moments-fixed",
+        "hits": 49,
+        "hard_hits": 11,
+        "file": "seed47\\tworoom-moments-fixed-10.json"
+      },
+      {
+        "seed": 47,
+        "method": "moments-growth",
+        "hits": 49,
+        "hard_hits": 11,
+        "file": "seed47\\tworoom-moments-growth-10.json"
+      }
+    ],
+    "hard_indices": [
+      0,
+      5,
+      8,
+      14,
+      23,
+      24,
+      35,
+      38,
+      43,
+      44,
+      47,
+      49
+    ],
+    "paired": {
+      "feedback": {
+        "difference": 0.08,
+        "interval": [
+          -0.02666666666666667,
+          0.19333333333333333
+        ],
+        "improved": 7,
+        "worse": 3
+      },
+      "fixed": {
+        "difference": -0.46,
+        "interval": [
+          -0.6,
+          -0.32
+        ],
+        "improved": 0,
+        "worse": 23
+      },
+      "growth": {
+        "difference": -0.54,
+        "interval": [
+          -0.68,
+          -0.38
+        ],
+        "improved": 1,
+        "worse": 28
+      },
+      "lewm": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worse": 0
+      },
+      "moments-base": {
+        "difference": 0.1,
+        "interval": [
+          0.0,
+          0.2
+        ],
+        "improved": 6,
+        "worse": 1
+      },
+      "moments-fixed": {
+        "difference": 0.10666666666666666,
+        "interval": [
+          0.019999999999999997,
+          0.20666666666666664
+        ],
+        "improved": 6,
+        "worse": 2
+      },
+      "moments-growth": {
+        "difference": 0.12,
+        "interval": [
+          0.04,
+          0.22
+        ],
+        "improved": 6,
+        "worse": 0
+      },
+      "random": {
+        "difference": -0.46,
+        "interval": [
+          -0.6,
+          -0.32
+        ],
+        "improved": 1,
+        "worse": 24
+      },
+      "switch": {
+        "difference": 0.02,
+        "interval": [
+          0.0,
+          0.06
+        ],
+        "improved": 1,
+        "worse": 0
+      }
+    }
+  },
+  {
+    "task": "pusht",
+    "n": 500,
+    "hard_count": 36,
+    "results": [
+      {
+        "seed": 11,
+        "method": "fixed",
+        "hits": 4,
+        "hard_hits": 3,
+        "file": "pusht-fixed-30.json"
+      },
+      {
+        "seed": 11,
+        "method": "growth",
+        "hits": 3,
+        "hard_hits": 2,
+        "file": "pusht-growth-30.json"
+      },
+      {
+        "seed": 11,
+        "method": "lewm",
+        "hits": 48,
+        "hard_hits": 35,
+        "file": "pusht-lewm-30.json"
+      },
+      {
+        "seed": 11,
+        "method": "moments-fixed",
+        "hits": 24,
+        "hard_hits": 16,
+        "file": "pusht-moments-fixed-30.json"
+      },
+      {
+        "seed": 11,
+        "method": "moments-growth",
+        "hits": 18,
+        "hard_hits": 10,
+        "file": "pusht-moments-growth-30.json"
+      },
+      {
+        "seed": 11,
+        "method": "random",
+        "hits": 1,
+        "hard_hits": 1,
+        "file": "pusht-random-30.json"
+      },
+      {
+        "seed": 23,
+        "method": "moments-fixed",
+        "hits": 25,
+        "hard_hits": 16,
+        "file": "seed23\\pusht-moments-fixed-30.json"
+      },
+      {
+        "seed": 23,
+        "method": "moments-growth",
+        "hits": 21,
+        "hard_hits": 17,
+        "file": "seed23\\pusht-moments-growth-30.json"
+      },
+      {
+        "seed": 47,
+        "method": "moments-fixed",
+        "hits": 24,
+        "hard_hits": 16,
+        "file": "seed47\\pusht-moments-fixed-30.json"
+      },
+      {
+        "seed": 47,
+        "method": "moments-growth",
+        "hits": 19,
+        "hard_hits": 12,
+        "file": "seed47\\pusht-moments-growth-30.json"
+      }
+    ],
+    "hard_indices": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      48,
+      49
+    ],
+    "paired": {
+      "fixed": {
+        "difference": -0.88,
+        "interval": [
+          -0.96,
+          -0.78
+        ],
+        "improved": 0,
+        "worse": 44
+      },
+      "growth": {
+        "difference": -0.9,
+        "interval": [
+          -0.98,
+          -0.82
+        ],
+        "improved": 0,
+        "worse": 45
+      },
+      "lewm": {
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worse": 0
+      },
+      "moments-fixed": {
+        "difference": -0.4733333333333334,
+        "interval": [
+          -0.6,
+          -0.3466666666666666
+        ],
+        "improved": 1,
+        "worse": 33
+      },
+      "moments-growth": {
+        "difference": -0.5733333333333334,
+        "interval": [
+          -0.6933333333333335,
+          -0.44000000000000006
+        ],
+        "improved": 1,
+        "worse": 38
+      },
+      "random": {
+        "difference": -0.94,
+        "interval": [
+          -1.0,
+          -0.86
+        ],
+        "improved": 0,
+        "worse": 47
+      }
+    }
+  }
+]

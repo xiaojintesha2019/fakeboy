@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "head": "reflex",
+      "calls": 0,
+      "signals": null
+    },
+    {
+      "head": "stage",
+      "calls": 0,
+      "signals": null
+    },
+    {
+      "head": "value",
+      "calls": 0,
+      "signals": null
+    }
+  ],
+  "weights": [
+    0.05,
+    0.15,
+    0.8
+  ],
+  "reset": 97500
+}

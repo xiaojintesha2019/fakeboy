@@ -1,0 +1,11 @@
+-r ../requirements.txt
+gymnasium==1.2.3
+pygame==2.6.1
+pymunk==7.2.0
+shapely==2.1.2
+h5py==3.16.0
+hdf5plugin==7.1.0
+opencv-python-headless==4.11.0.86
+zstandard==0.24.0
+einops==0.8.1
+loguru==0.7.3

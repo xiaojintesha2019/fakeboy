@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "cartpole-balance": {
+      "valid": 800,
+      "false_alarm": 0,
+      "range_alarm": 30,
+      "radial_missed": 0,
+      "phase_missed": 800
+    },
+    "cartpole-swingup": {
+      "valid": 800,
+      "false_alarm": 0,
+      "range_alarm": 50,
+      "radial_missed": 0,
+      "phase_missed": 800
+    },
+    "pendulum-swingup": {
+      "valid": 800,
+      "false_alarm": 0,
+      "range_alarm": 0,
+      "radial_missed": 0,
+      "phase_missed": 800
+    }
+  },
+  "scores": {
+    "bare": 840.8126249612161,
+    "clean": 840.8126249612161,
+    "unprotected": 413.14162649702683,
+    "guard": 840.2918600085566
+  },
+  "episodes": 64
+}

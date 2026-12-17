@@ -1,0 +1,110 @@
+{
+  "screen": {
+    "previous": {
+      "mean": 163.61778588624108,
+      "entered": 4,
+      "first_step": 555.0,
+      "stay_steps": 157.5,
+      "end_upright": 1,
+      "calls": 68,
+      "main_minus_method": 207.63653413025975,
+      "ci": [
+        126.01648714118173,
+        284.64037557337167
+      ]
+    },
+    "open": {
+      "mean": 471.84420295307336,
+      "entered": 40,
+      "first_step": 239.25,
+      "stay_steps": 197.25,
+      "end_upright": 9,
+      "calls": 789,
+      "main_minus_method": -100.58988293657254,
+      "ci": [
+        -252.1369433711729,
+        15.44256711990677
+      ]
+    },
+    "approach_only": {
+      "mean": 382.0216733220562,
+      "entered": 10,
+      "first_step": 200.0,
+      "stay_steps": 57.0,
+      "end_upright": 0,
+      "calls": 0,
+      "main_minus_method": -10.767353305555392,
+      "ci": [
+        -56.027737707023576,
+        23.725677790357402
+      ]
+    },
+    "chain": {
+      "mean": 371.2543200165008,
+      "entered": 10,
+      "first_step": 200.0,
+      "stay_steps": 85.0,
+      "end_upright": 0,
+      "calls": 92,
+      "main_minus_method": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "validation": {
+    "previous": {
+      "mean": 151.3020658585649,
+      "entered": 1,
+      "first_step": 490.0,
+      "stay_steps": 20.0,
+      "end_upright": 0,
+      "calls": 4,
+      "main_minus_method": 690.0374109832784,
+      "ci": [
+        664.3035827062749,
+        716.6090776667453
+      ]
+    },
+    "direct": {
+      "mean": 491.09804294891273,
+      "entered": 20,
+      "first_step": 388.0,
+      "stay_steps": 447.5,
+      "end_upright": 10,
+      "calls": 895,
+      "main_minus_method": 350.24143389293056,
+      "ci": [
+        201.15616457135866,
+        466.264502074613
+      ]
+    },
+    "bridge_only": {
+      "mean": 841.3394768418433,
+      "entered": 40,
+      "first_step": 206.25,
+      "stay_steps": 793.75,
+      "end_upright": 40,
+      "calls": 0,
+      "main_minus_method": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "full": {
+      "mean": 743.494067489459,
+      "entered": 40,
+      "first_step": 206.25,
+      "stay_steps": 525.0,
+      "end_upright": 35,
+      "calls": 2409,
+      "main_minus_method": 97.84540935238435,
+      "ci": [
+        11.695163102020377,
+        236.17359300217547
+      ]
+    }
+  }
+}

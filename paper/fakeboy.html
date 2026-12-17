@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Fakeboy — Small Predictive Units for Feedback Control</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{background:#dce3e6;color:#18222b;margin:0;font:11.6pt/1.36 "Times New Roman",serif;counter-reset:page}
+section{width:210mm;height:297mm;background:white;margin:16px auto;padding:23mm 21mm 22mm;position:relative;break-after:page;counter-increment:page}
+section:last-of-type{break-after:auto}section:before,section:after{display:block;position:absolute;left:21mm;right:21mm;font:9pt Arial;color:#435968}
+section:before{content:"FAKEBOY    /    FEEDBACK CONTROL                                          RESEARCH PREPRINT     ·     DECEMBER 2026";white-space:pre;top:12mm;border-bottom:1px solid #afbbc3;padding-bottom:5px}
+section:after{content:"xiaojintesha2019     /     fakeboy                                                                                          " counter(page);white-space:pre;bottom:11mm}
+h1{font: bold 24pt/1.09 "Times New Roman";margin:0;padding:15px 0;text-align:center;border-block:2px solid #203747}
+h2{font-size:17pt;line-height:1.12;margin:17px 0 9px;color:#142d41}h2:first-child{margin-top:0}h3{font-size:13.2pt;margin:14px 0 5px}p{margin:0 0 9px;text-align:justify;hyphens:auto}
+a{color:#12536c;text-decoration:none}address{text-align:center;font:11pt/1.6 Arial;margin:12px 0}
+.abstract{margin:0 20px 14px;font-size:11pt}.abstract h2{text-align:center;font-size:14pt}
+table{width:100%;border-collapse:collapse;font:10pt/1.23 Arial;border-block:1.5px solid #293c47;margin:10px 0}
+td,th{text-align:right;padding:5px 4px;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}
+th{border-bottom:1px solid #617985;font-size:9pt}tr.hi{background:#e3f2ef}
+figcaption,.note{font-size:10.4pt;line-height:1.28;margin:7px 0 14px}figure{margin:10px 0}img{display:block;width:100%}
+.eq{font:italic 13pt/1.6 "Cambria Math","Times New Roman";margin:10px;text-align:center}.eq span{float:right;font:11pt/1.8 "Times New Roman"}
+.refs p{padding-left:23px;text-indent:-23px;font-size:10.6pt;line-height:1.24;text-align:left}
+code{font:9.5pt Consolas,monospace}ol{margin:7px 0 10px;padding-left:24px}li{margin:4px 0}
+@media print{body{background:white}section{margin:0}*{print-color-adjust:exact}}
+</style>
+<section><h1>Fakeboy<br>Small Predictive Units for Feedback Control<br>in Changing Physical Environments</h1>
+<address>xiaojintesha2019 &nbsp;·&nbsp; Independent research<br><a href="https://github.com/xiaojintesha2019/fakeboy">github.com/xiaojintesha2019/fakeboy</a></address>
+<div class="abstract"><h2>Abstract</h2>
+<p>When a physical controller fails, should it change its parameters, recruit another predictor, or reinterpret its inputs? We investigate this question through three simulator studies of structural adaptation, contact planning, and skill transfer. In a piecewise force field, growth driven by prediction residuals reduces five-step position error from 0.0410 to 0.0237 relative to spatial grouping. On Push-T, a specialized dual controller with 29,610 active learned parameters succeeds in 535 of 600 runs over 200 tasks. Its proposal module improves success by 6.83 percentage points, whereas learned differentiation has no clear advantage over an update-matched network. A separate feedback controller transfers to two families of cart-pole simulators after a short identification procedure. For swing-up with limited actuation, the same strategy often fails. Our experiments distinguish the benefits of local correction from those of structural change and identify the task knowledge that makes small controllers useful.</p></div>
+<h2>1 &nbsp; Introduction</h2>
+<p>Our division of labor was simple. GPT did much of the typing. I was His Excellency GPT’s boss, a position I secured by paying the bill.</p>
+<p>The experiment that motivated this work was less glamorous. A computer agent could request audio playback yet had no independent evidence that a speaker had made a sound. A successful command and a successful physical outcome are different observations. The gap between them suggests a learning signal that can be measured without asking a language model to describe the scene.</p>
+<p>We take inspiration from variation, selection, and retention in biology. A unit can propose a change. A controller can test the change on new situations. A memory can retain the circumstances in which it helped or failed. These operations define an engineering hypothesis about adaptation. They make no claim about the mechanisms of biological evolution or neural tissue.</p>
+<p>We ask three questions. Does error-driven growth outperform a simpler partition of the same experience? Which component accounts for successful visual planning? Can a frozen skill survive a change in the relationship between sensing and action? We report failures alongside improvements because each question bears on whether adding complexity is justified.</p>
+</section>
+<section><h2>2 &nbsp; Framework and related work</h2>
+<p>Fakeboy is a collection of controlled experiments. The three branches below implement a shared cycle of prediction, action, observation, and revision. A learned representation does not pass through all three branches in sequence.</p>
+<figure><img src="framework.svg" alt="Detailed algorithm and code map for the three experimental branches"><figcaption><b>Figure 1.</b> Implementation map. Arrows show the main data path. In Push-T the advisor proposes actions directly to the search procedure, while the router weights contact predictions. Only the state-control experiments with a guard enforce the illustrated interlock. Paths are relative to the corresponding experiment directory.</figcaption></figure>
+<p><b>Learning representations.</b> I-JEPA predicts missing embeddings [1]. LeWorldModel (LeWM) trains an image encoder and action-conditioned predictor jointly [2]. Its ability to learn features from pixels carries a cost that our Push-T controller avoids by specifying a geometry extractor. That choice narrows the tasks to which the result applies.</p>
+<p><b>Planning and variation.</b> DreamerV3 and TD-MPC2 learn policies or values through extensive interaction [3, 4]. Our small-data controller samples plans without a comparable learned critic. NEAT evolves neural topologies [5], while options give temporally extended actions explicit initiation and termination conditions [6]. We borrow the questions of when to add structure and when to hand control to another skill.</p>
+</section>
+<section><h2>3 &nbsp; Methods</h2>
+<h3>3.1 &nbsp; Local credit and structural change</h3>
+<p>Let <i>x</i> denote an observation, <i>a</i> an action and <i>y</i> the observed outcome. Unit <i>i</i> predicts a local outcome from its own features and messages from neighbors. A stop-gradient operator (sg) keeps adjacent parameters fixed during the update. In the force-field study the local units use 32-dimensional gated recurrent states with separate optimizers.</p>
+<div class="eq">ŷ<sub>i</sub> = f<sub>θᵢ</sub>(x, a, {sg(m<sub>j</sub>)}<sub>j ∈ N(i)</sub>), &nbsp;&nbsp; e<sub>i</sub> = y − ŷ<sub>i</sub>.<span>(1)</span></div>
+<p>The graph starts with twelve units. Candidate locations lie on a body-centered cubic lattice. Three consecutive anomalous windows of 128 samples trigger clustering of training residuals. A parallel candidate and a serial correction each receive 64 update steps per group. The gate requires a validation improvement of at least 15%. Where previous validation examples exist, the permitted increase in old-task error is 3%. Two consecutive deteriorating windows allow rollback. This is a task-specific protocol. In particular, the later Push-T experiments use separate structural tests.</p>
+<p>Our initial muscle simulator separates mechanical activation, force, fatigue, and recovery from the computational budget for creating units and links. A budget debit is an accounting operation. It has no calibration in joules. The muscle model is a separate prototype and does not drive the walker benchmark.</p>
+<h3>3.2 &nbsp; Asymmetric planning for contact</h3>
+<p>A fixed image routine segments the pusher and block using colors. Centroids and signed moments produce two pusher coordinates, two block coordinates and two orientation components. Five planar actions form a vector of length ten. A linear motor predicts pusher displacement. In a block-centered frame, three specialists estimate the local translation and rotation for idle, crossbar and stem contact.</p>
+<div class="eq">w = softmax(g<sub>φ</sub>(c)), &nbsp;&nbsp; Δ̂ = Σ<sub>i</sub> w<sub>i</sub> sg(Δ̂<sub>i</sub>).<span>(2)</span></div>
+<p>The router receives ten contact features and nine proposal components. A second network estimates four intermediate pusher positions from the current and goal geometry. Its supervision comes from 3,000 overlapping expert windows in the training clips. The forward model scores proposed trajectories, including those supplied by the advisor. A controller may reject every suggestion.</p>
+<p>The cross-entropy method evaluates 300 sequences in each of 30 rounds and retains 30 elites. A sequence spans five action blocks. The system executes up to 25 steps before replanning, for at most 50 environment steps. Each full planning cycle therefore entails 9,000 candidate sequences and 45,000 predicted block transitions. Parameter counts alone say little about the latency of this search.</p>
+</section><section><h3>3.3 &nbsp; Residual attributes and memory</h3>
+<p>We tested whether new computations could be built from recurrent combinations of older ones. For activations <i>a</i> and <i>b</i> and their preceding traces <i>h</i>, we form a product, an absolute difference and a directed temporal interaction. Each new pair must include a member of the newest layer. Traces are reset at sequence boundaries.</p>
+<div class="eq">ψ(a,b) = (ab, |a − b|, ah<sub>b</sub> − bh<sub>a</sub>), &nbsp; h′ = 0.55h + 0.45x.<span>(3)</span></div>
+<p>We remove the part predicted linearly by the existing attributes, rescale the residuals and examine the first sixteen principal directions. At least three pairs must each supply 4% of squared loading mass. No pair may supply more than 65%. A local readout predicts residual error in drive response, translation, orientation change and goal progress. Greedy admission requires a validation improvement above 0.1%, with at most four units per layer and three additional layers. Reusing this validation set favors accidental improvements.</p>
+<h3>3.4 &nbsp; Extracting a skill from weak demonstrations</h3>
+<p>For state-based control [7], we segment random trajectories into ten-step intervals. We rank fragments by their mean reward minus 0.15 times the norm of their standardized state change. The median of eight highly ranked states gives an anchor. Nearby transitions receive more weight in a fit of the local dynamics. The method assumes that slow movement near high reward identifies a desirable regime. This assumption is poor during swing-up.</p>
+<p>Three finite-horizon linear quadratic regulators apply feedback around the anchor over 1, 6 and 40 intervals, with mixture weights 0.05, 0.15 and 0.80. A separate approach controller fits angular dynamics from random data, searches over 2,048 initial action sequences and refines the best three by nonlinear least squares. A time-varying regulator follows the resulting 20-block plan. A further feedback law can maintain the target when the previous skill would fail to take over. These are explicit control priors.</p>
+<h3>3.5 &nbsp; Discovering an inverse correction</h3>
+<p>Two opposite probes of magnitude 0.25 produce estimates of offset <i>b</i> and gain <i>g</i> under the learned local dynamics. A third command gives a sample of the inverse relation between observed effect and command. Candidate terms are constants, inputs, products and ratios. We eliminate ratios involving a potentially zero request or offset. Leave-one-source-out regression compares all 175 subsets of one to three terms from ten features, penalizing each term by 10<sup>−5</sup>. For desired response <i>r</i>, the selected rule is</p>
+<div class="eq">u = clip(0.987523 r/g − 1.039760 b/g, −1, 1).<span>(4)</span></div>
+<p>Responses below 0.12 cause abstention. The restricted vocabulary, probe schedule, and validity checks are supplied by the experimenter. The fit chooses the expression and coefficients.</p></section>
+<section><h2>4 &nbsp; Experiments</h2>
+<h3>4.1 &nbsp; Growth in a piecewise force field</h3>
+<p>In a square domain, the commanded displacement is 0.14 times the action. A region-dependent vector of length 0.065 perturbs the motion. We evaluate four and nine regions across three training seeds. Models see coordinates and actions. Each setting has 4,096 adaptation samples, 512 admission examples and 4,096 test samples. In the goal-reaching test, the controller chooses among 25 candidates at each step.</p>
+<table><tr><th>Model</th><th>1-step RMSE ↓</th><th>5-step RMSE ↓</th><th>Reach in 8 ↑</th></tr>
+<tr><td>Frozen initialization</td><td>0.0460</td><td>0.1945</td><td>35.2%</td></tr>
+<tr><td>Continue with 12 units</td><td>0.0267</td><td>0.0951</td><td>59.1%</td></tr>
+<tr><td>Spatial grouping</td><td>0.0159</td><td>0.0410</td><td>70.1%</td></tr>
+<tr class="hi"><td>Residual grouping</td><td>0.0097</td><td>0.0237</td><td>71.7%</td></tr></table>
+<figcaption><b>Table 1.</b> Simulated perturbations. Spatial grouping matches the number of added experts. Over 768 paired goals, the eight-step difference is +1.69 percentage points, with a conditional bootstrap interval of [0.52, 2.86]. The interval excludes retraining variation.</figcaption>
+<h3>4.2 &nbsp; Push-T and the cost of specialization</h3>
+<p>We count learned parameters used by the manual controller. Each specialist is a 10–64–64–3 multilayer perceptron. The 19–48–48–3 router and 8–96–96–8 advisor are trained separately. We exclude a pooled comparison module with 18,307 parameters instantiated by the same class. The motor includes its bias.</p>
+<table><tr><th>Component</th><th>Parameters</th><th>Function</th></tr>
+<tr><td>Motor</td><td>22</td><td>Pusher displacement</td></tr>
+<tr><td>Three contact specialists</td><td>15,177</td><td>Local block motion</td></tr>
+<tr><td>Router</td><td>3,459</td><td>Mixture weights</td></tr>
+<tr><td>Advisor</td><td>10,952</td><td>Waypoint proposals</td></tr>
+<tr class="hi"><td>Active manual system</td><td>29,610</td><td>Geometry to control</td></tr>
+<tr><td>LeWM Push-T checkpoint</td><td>18,034,478</td><td>Includes visual encoding</td></tr></table>
+<figcaption><b>Table 2.</b> Scope of the count. The local LeWM tensor inventory excludes normalization running statistics and counters. Maes et al. [2] describe a model of roughly 15M parameters. The public checkpoint also includes projection and action modules.</figcaption>
+<p>The active manual controller has about 1/609 as many learned parameters as the measured checkpoint. It uses a hand-designed color and moment extractor, geometric contact rules and expert waypoints. LeWM learns a representation from pixels. This comparison measures the size of different computations. It provides no estimate of a speedup, energy saving, or equivalence in visual understanding.</p></section>
+<section><h3>4.3 &nbsp; Auditing the contact experiments</h3>
+<p>The public Push-T file has 18,685 episodes but only 185 distinct initial configurations under exact grouping of pusher pose, block position and angle. Our original protocol normalized actions using the entire file. TwoRoom used the same procedure. We exclude these early scores from our primary comparison. In the corrected experiment, the normalizer uses 25,000 training actions from 500 clips.</p>
+<p>We sample 200 further episodes, one task per episode. The target observation is 25 steps ahead. Success requires joint pusher and block position error below 20 and angle error below 20 degrees, within 50 steps. The score averages three training seeds on the same tasks. Of the 200 tasks, 182 share an episode-start family with training. Thus this experiment tests new trajectories more directly than new layouts.</p>
+<table><tr><th>Controller</th><th>Seed 11</th><th>23</th><th>47</th><th>Success</th></tr>
+<tr><td>Advisor executed directly</td><td>129</td><td>139</td><td>133</td><td>66.83%</td></tr>
+<tr><td>Manual experts, advisor off</td><td>165</td><td>163</td><td>166</td><td>82.33%</td></tr>
+<tr class="hi"><td>Manual dual controller</td><td>179</td><td>176</td><td>180</td><td>89.17%</td></tr>
+<tr><td>Differentiated units and advisor</td><td>178</td><td>177</td><td>183</td><td>89.67%</td></tr>
+<tr><td>Update-matched single network</td><td>180</td><td>182</td><td>179</td><td>90.17%</td></tr>
+<tr><td>Pooled network with contact features</td><td>183</td><td>180</td><td>181</td><td>90.67%</td></tr></table>
+<figcaption><b>Table 3.</b> Successful trials per 200 tasks. The two middle learning alternatives receive 4,040 local updates each. Training time and parameter counts differ. The pooled alternative uses a different update budget.</figcaption>
+<p>Pairing by task and resampling 121 starting families gives +6.83 points [3.07, 11.00] for enabling advice. Differentiation versus the matched network gives −0.50 points [−2.54, 1.77]. We use 20,000 bootstrap replicates conditional on the three fitted seeds. Only the differentiation contrast was the original primary hypothesis. A post hoc retraining study holding out 60 full starting families gives +1.67 points [−1.11, 4.44]. Earlier development had encountered all families.</p>
+<p>On a separate 20-task comparison, the public LeWM checkpoint solved 20 tasks. The manual dual controller solved 18, 17 and 17. We lack LeWM’s per-episode training manifest. The sample and differences in pretraining prevent a claim of parity.</p>
+<h3>4.4 &nbsp; Can attributes keep growing?</h3>
+<p>Across three fitted models, 19 original attributes produced 34 additional units. On 1,147 common transitions, mean squared error rose from 0.66038 for the refitted first layer to 0.66819 for four layers. Only 16 of 34 individual removals increased error. Across 270 trials on 30 starting groups, success counts were 228 for the original, 225 for the refit and 226 for four layers. Admission gains did not survive the change of trajectories.</p></section><section><h2>5 &nbsp; Reuse and control under change</h2>
+<h3>5.1 &nbsp; Does the next skill help?</h3>
+<p>On cart-pole balance, the mean return of 64 random training trajectories is 257.16, with a maximum of 447.17. In separate evaluation episodes the local three-head skill reaches 757.79, compared with 194.30 for the recursive planner and 749.11 for the long-horizon head alone. The paired 95% interval for the extra heads is [−0.79, 24.17] points. Most of the benefit is consistent with fitting a local model and applying long-horizon feedback.</p>
+<p>In swing-up, entry into the stabilizer’s activation set is a distinct problem. An initial trial motivated an additional controller to catch residual velocity. We then replaced the eight training seeds and tested five new starts per seed. A successful handoff requires the receiving controller to maintain the state it inherits.</p>
+<table><tr><th>Swing-up policy</th><th>Return</th><th>Entered region</th><th>Upright at end</th></tr>
+<tr><td>Earlier transfer policy</td><td>151.30</td><td>1/40</td><td>0/40</td></tr>
+<tr><td>Approach and direct handoff</td><td>491.10</td><td>20/40</td><td>10/40</td></tr>
+<tr><td>Recovery with handoff enabled</td><td>743.49</td><td>40/40</td><td>35/40</td></tr>
+<tr class="hi"><td>Continue recovery</td><td>841.34</td><td>40/40</td><td>40/40</td></tr></table>
+<figcaption><b>Table 4.</b> End stability requires pole cosine above 0.95 at the last 20 decision times. Enabling handoff costs 97.85 return points on average. One seed accounts for much of the gap. The exploratory paired interval for continued recovery is [11.70, 236.17].</figcaption>
+<h3>5.2 &nbsp; Inverse corrections and negative evidence</h3>
+<p>For actuator changes at step 250, we fit Eq. 4 on 80 probes and test eight other models, two starts each, in four gain and bias conditions. Mean returns across 64 episodes per method are 832.84 for discrete skill selection, 833.86 for gain correction, 839.15 for the analytic inverse and 839.16 for the learned expression. The estimated 0.005-point advantage over the analytic rule has little practical significance. All methods finish upright in all 64 trials.</p>
+<p>We also learned conjunctions for a synthetic six-bit drive interlock. Sixteen labeled inputs produced ten candidate clauses with six false exclusions. Four counterexample queries reduced the set to seven clauses. We checked every one of the 64 Boolean inputs against an explicit specification. In an additional 64 runs, four inhibited decision intervals per run yielded 256 vetoes. The simulation treats inhibited output as zero drive. This finite check cannot certify a physical device or guarantee safe stopping.</p>
+<p>The distinction between missing evidence and impossible behavior matters. A unit-norm rotation check detected all 2,400 injected radial errors and missed all 2,400 phase reversals. A temporal test caught those reversals in a separate panel but initially raised 250 false alarms on 792 pendulum transitions because the sampling interval had changed.</p>
+</section>
+<section><h3>5.3 &nbsp; Frozen feedback across simulators</h3>
+<p>We take the componentwise median of eight aligned feedback laws. The source models used 128 random training episodes across balance and swing-up. A separate 16 episodes underlie the saved approach trajectory. In the balance test below, a target interface exposes two position and two velocity channels. We compare raw application of the gain with a short identification phase. Four random probe episodes yield 37–48 transitions per configuration and seed. Six other starts per seed are used for evaluation.</p>
+<p>The identifier fits a local linear transition and matches a position increment to an integrated velocity over possible channel permutations. The position with a larger effect on acceleration is assigned to the pole. The sign of the cart’s acceleration response gives actuator polarity. These assumptions restrict the method to systems with compatible coordinates, units and actuation. The four gain coefficients stay frozen.</p>
+<table><tr><th>Target interface</th><th>Raw</th><th>Remapped</th><th>Local LQR</th><th>Limit</th></tr>
+<tr><td>CartPole, nominal</td><td>500</td><td>500</td><td>500</td><td>500</td></tr>
+<tr><td>Half length / double length / 5× mass</td><td>500</td><td>500</td><td>500</td><td>500</td></tr>
+<tr><td>Reversed actuator</td><td>8.7</td><td>500</td><td>500</td><td>500</td></tr>
+<tr><td>Permuted observations</td><td>166.2</td><td>500</td><td>500</td><td>500</td></tr>
+<tr><td>Combined change</td><td>16.5</td><td>500</td><td>500</td><td>500</td></tr>
+<tr><td>MuJoCo InvertedPendulum</td><td>1,000</td><td>1,000</td><td>587.2</td><td>1,000</td></tr>
+<tr class="hi"><td>MuJoCo, reversed and permuted</td><td>11.0</td><td>1,000</td><td>586.7</td><td>1,000</td></tr></table>
+<figcaption><b>Table 5.</b> Mean survival steps over 30 evaluations per setting. Row two summarizes three separate conditions with identical scores. Remapping reaches the time limit in 270 of 270 trials. The data are censored by these limits and reuse random seeds across settings.</figcaption>
+<p>A more ambitious selector, using the spectral radius of the estimated closed-loop system to choose between remapping and local LQR, reduced survival to 668.5 steps on the altered MuJoCo interface. Model selection can undo successful identification.</p>
+<h3>5.4 &nbsp; A counterexample from limited actuation</h3>
+<p>In a second test, the swing-up actuator changes from the first step. With reversed polarity, two ten-step probes raise mean return from 111.54 to 819.71 and restore final stability in all ten cases. With 70% drive strength, return falls from 351.17 to 329.59 and stable finishes decrease from four to three. With nominal strength, probing costs 22.63 points. Correcting the sign of an action and recovering force that an actuator cannot supply are different problems. A constrained approach planner must account for the available force and the state reached after probing.</p>
+</section>
+<section><h2>6 &nbsp; Where generalization stops</h2>
+<p>We separate the dedicated controller from a general low-data predictor. For each task, 8,000 random environment steps train linear, quadratic and recursive models. The next 2,000 steps calibrate their output weights. For each coordinate, weights are proportional to (validation error + 0.02)<sup>−2</sup>. We plan five ten-step blocks with 64 sampled sequences. When training yields no reward, the mixture explores randomly. The comparison uses three training seeds with three additional test starts each.</p>
+<table><tr><th>Control Suite task [7]</th><th>Recursive</th><th>Mixture</th><th>DreamerV3</th><th>TD-MPC2</th></tr>
+<tr><td>Cartpole balance</td><td>184.2</td><td>308.5</td><td>990.6</td><td>998.3</td></tr>
+<tr><td>Cartpole swing-up</td><td>103.2</td><td>109.7</td><td>856.0</td><td>877.2</td></tr>
+<tr><td>Pendulum swing-up</td><td>0</td><td>0</td><td>785.0</td><td>838.0</td></tr>
+<tr><td>Reacher easy</td><td>5.6</td><td>29.2</td><td>961.8</td><td>987.2</td></tr>
+<tr><td>Reacher hard</td><td>2.1</td><td>0</td><td>948.6</td><td>981.8</td></tr>
+<tr><td>Walker stand</td><td>159.1</td><td>181.9</td><td>957.2</td><td>992.7</td></tr>
+<tr><td>Walker walk</td><td>49.7</td><td>55.3</td><td>881.0</td><td>981.1</td></tr>
+<tr><td>Walker run</td><td>29.7</td><td>34.3</td><td>655.5</td><td>877.2</td></tr></table>
+<figcaption><b>Table 6.</b> Mean episode return. The last columns are public state-based curves at 490,000 and 4,000,000 reported steps [3, 4]. Our budget is 10,000 steps. The curves give context only. Training, action repetition, test protocols and compute are unmatched.</figcaption>
+<p>Single-block state prediction improved on all eight tasks. Returns improved on six. The mixture beat both random action and quadratic prediction on only three. A good local fit is insufficient when the controller cannot identify rewarding behavior.</p>
+<h3>6.1 &nbsp; Additional probes of the design</h3>
+<p><b>Partial observations.</b> On POPGym [8], two-frame differencing and a learned observer both reached normalized return 1.0 on the three clean PositionOnlyCartPole variants. An observer fitted on 1,356 easy-condition steps gave 0.981, 0.468 and 0.264 as noise increased. A two-frame estimate gave 0.219, 0.174 and 0.166. Each cell averages 30 episodes.</p>
+<p><b>Spatial memory.</b> On OGBench PointMaze [9], a graph built from up to 30,000 exploration steps per map improved direct pursuit from 7/25 to 20/25 on Medium and 9/25 to 15/25 on Large. One Large target regressed from 5/5 to 0/5. This uses our own exploration data.</p>
+<p><b>Hidden targets.</b> In Meta-World ML1 reach-v3 [10], a local reward-gradient controller reached 50/50 test goals within 160 steps versus 0/50 for persistent random actions. It relies on dense rewards and aligned control axes. These last two studies use dedicated adaptations outside the official offline and meta-learning protocols.</p>
+</section>
+<section><h2>7 &nbsp; Discussion and conclusion</h2>
+<p>Our strongest result is a separation of mechanisms. On Push-T, proposing good intermediate actions mattered more than adding experts. In balance, a controller derived from weak trajectories could be effective because the coupling between the local dynamics and the goal was known. During transfer, simply restoring the meaning of input channels sometimes recovered all measurable performance.</p>
+<p>Biological evolution motivates retention under selection, but a simulator allows identical restarts and explicit counterfactual comparisons that an organism rarely receives. We used these privileges. Further work should charge for probes, compare against equal-compute system identification, and withhold whole mechanism families. A decisive test would require a controller to choose between recalibration and structural change on an unseen mechanism without an experimenter choosing its feature map.</p>
+<p><b>Availability and disclosure.</b> The public repository includes source, compact model artifacts and trial summaries. The experiments are simulated. No robot safety or hardware efficiency claim is made. GPT assisted implementation and writing. This independent preprint has not undergone peer review.</p>
+<h2>References</h2>
+<div class="refs">
+<p>[1] M. Assran et al. Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture. CVPR, 2023. <a href="https://arxiv.org/abs/2301.08243">arXiv:2301.08243</a>.</p>
+<p>[2] L. Maes, Q. Le Lidec, D. Scieur, Y. LeCun, and R. Balestriero. LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels. 2026. <a href="https://arxiv.org/abs/2603.19312">arXiv:2603.19312</a>.</p>
+<p>[3] D. Hafner, J. Pasukonis, J. Ba, and T. Lillicrap. Mastering diverse control tasks through world models. Nature, 2025. <a href="https://github.com/danijar/dreamerv3/tree/e01491fad6434b2245a3b8ca201dd7faedcc458c/scores">Released score files</a>.</p>
+<p>[4] N. Hansen, H. Su, and X. Wang. TD-MPC2: Scalable, Robust World Models for Continuous Control. ICLR, 2024. <a href="https://github.com/nicklashansen/tdmpc2/tree/332f19e4aba4bffe2dc736f45ea7f7bdc585903a/results">Released score files</a>.</p>
+<p>[5] K. O. Stanley and R. Miikkulainen. Evolving Neural Networks through Augmenting Topologies. Evolutionary Computation 10(2), 99–127, 2002. <a href="https://doi.org/10.1162/106365602320169811">doi:10.1162/106365602320169811</a>.</p>
+<p>[6] R. S. Sutton, D. Precup, and S. Singh. Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning. Artificial Intelligence 112, 181–211, 1999.</p>
+<p>[7] Y. Tassa et al. DeepMind Control Suite. 2018. <a href="https://arxiv.org/abs/1801.00690">arXiv:1801.00690</a>.</p>
+<p>[8] S. Morad et al. POPGym: Benchmarking Partially Observable Reinforcement Learning. ICLR, 2023. <a href="https://github.com/proroklab/popgym">Project</a>.</p>
+<p>[9] S. Park et al. OGBench: Benchmarking Offline Goal-Conditioned RL. ICLR, 2025. <a href="https://github.com/seohongpark/ogbench">Project</a>.</p>
+<p>[10] T. Yu et al. Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning. CoRL, 2019. <a href="https://github.com/Farama-Foundation/Metaworld">Maintained environments</a>.</p>
+</div></section></html>

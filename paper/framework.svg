@@ -1,0 +1,108 @@
+<svg width="1280" height="1080" viewBox="0 0 1280 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Fakeboy implementation, three experimental branches and feedback</title>
+<desc id="d">Archived evidence is used for local model selection. Push-T planning and sensor-based control have separate implementations. Only the guarded branch uses a runtime veto.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path fill="#476274" d="M0 0L6 3L0 6Z"/></marker></defs>
+<rect width="1280" height="1080" rx="16" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122d42">
+<text x="38" y="51" font-size="29" font-weight="bold">FAKEBOY   /   How a prediction becomes an action</text>
+<text x="38" y="84" font-size="21">Read each branch left to right. The branches share a research question and have separate weights.</text>
+<text x="38" y="136" font-size="20" fill="#246c74" font-weight="bold" letter-spacing="1.3">01   LOCAL ADAPTATION</text>
+<rect x="36" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="36" y="155" width="284" height="5" fill="#246c74"/>
+ <text x="48" y="190" font-size="21" font-weight="bold">Observe a change</text>
+ <text x="48" y="218" font-size="17.5">State, action, outcome</text><text x="48" y="242" font-size="17.5">Separate fit and validation sets</text>
+ <text x="48" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">piecewise.py</text>
+<path d="M320 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="343" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="343" y="155" width="284" height="5" fill="#246c74"/>
+ <text x="355" y="190" font-size="21" font-weight="bold">Propose a unit</text>
+ <text x="355" y="218" font-size="17.5">Cluster persistent residuals</text><text x="355" y="242" font-size="17.5">Parallel or serial candidate</text>
+ <text x="355" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">growth.py</text>
+<path d="M627 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="650" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="650" y="155" width="284" height="5" fill="#246c74"/>
+ <text x="662" y="190" font-size="21" font-weight="bold">Learn locally</text>
+ <text x="662" y="218" font-size="17.5">Detached neighbor messages</text><text x="662" y="242" font-size="17.5">GRU and prediction head</text>
+ <text x="662" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">model.py</text>
+<path d="M934 222h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="957" y="155" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="957" y="155" width="284" height="5" fill="#246c74"/>
+ <text x="969" y="190" font-size="21" font-weight="bold">Select or revert</text>
+ <text x="969" y="218" font-size="17.5">Check new and retained tasks</text><text x="969" y="242" font-size="17.5">Admit, reject or roll back</text>
+ <text x="969" y="273" font-family="Consolas,monospace" font-size="15.2" fill="#246c74">growth.py</text>
+<path d="M1110 291v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+ <rect x="430" y="299" width="420" height="26" fill="#f5f8fa"/><text x="640" y="319" font-size="17" fill="#476274" text-anchor="middle">Next training window and retained examples</text>
+<text x="38" y="370" font-size="20" fill="#2f568c" font-weight="bold" letter-spacing="1.3">02   PUSH-T    /    ACTIVE PARAMETERS IN THE MANUAL DUAL CONTROLLER</text>
+<rect x="36" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="36" y="389" width="284" height="5" fill="#2f568c"/>
+ <text x="48" y="424" font-size="21" font-weight="bold">Encode two images</text>
+ <text x="48" y="452" font-size="17.5">RGB masks and moments</text><text x="48" y="476" font-size="17.5">6 values per frame</text>
+ <text x="48" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">moments.py</text>
+<path d="M320 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="343" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="343" y="389" width="284" height="5" fill="#2f568c"/>
+ <text x="355" y="424" font-size="21" font-weight="bold">Predict contact</text>
+ <text x="355" y="452" font-size="17.5">Linear motor  ·  22</text><text x="355" y="476" font-size="17.5">Three experts  ·  15,177</text>
+ <text x="355" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">central/specialists.py</text>
+<path d="M627 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="650" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="650" y="389" width="284" height="5" fill="#2f568c"/>
+ <text x="662" y="424" font-size="21" font-weight="bold">Weight proposals</text>
+ <text x="662" y="452" font-size="17.5">Router  ·  3,459</text><text x="662" y="476" font-size="17.5">Advisor  ·  10,952</text>
+ <text x="662" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">dual/controller.py</text>
+<path d="M934 456h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="957" y="389" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="957" y="389" width="284" height="5" fill="#2f568c"/>
+ <text x="969" y="424" font-size="21" font-weight="bold">Search and execute</text>
+ <text x="969" y="452" font-size="17.5">300 × 30 plans per cycle</text><text x="969" y="476" font-size="17.5">Reobserve after 25 steps</text>
+ <text x="969" y="507" font-family="Consolas,monospace" font-size="15.2" fill="#2f568c">benchmarks/evaluate.py</text>
+<path d="M1110 525v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+ <rect x="430" y="533" width="420" height="26" fill="#f5f8fa"/><text x="640" y="553" font-size="17" fill="#476274" text-anchor="middle">Feedback from the next image</text>
+<text x="38" y="604" font-size="20" fill="#006b5e" font-weight="bold" letter-spacing="1.3">03   STATE CONTROL    /    SKILL LEARNING AND DEPLOYMENT</text>
+<rect x="36" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="36" y="623" width="284" height="5" fill="#006b5e"/>
+ <text x="48" y="658" font-size="21" font-weight="bold">Distill experience</text>
+ <text x="48" y="686" font-size="17.5">Local fits and feedback gains</text><text x="48" y="710" font-size="17.5">Aggregate across sources</text>
+ <text x="48" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">skill.py + experience.py</text>
+<path d="M320 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="343" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="343" y="623" width="284" height="5" fill="#006b5e"/>
+ <text x="355" y="658" font-size="21" font-weight="bold">Generate a skill</text>
+ <text x="355" y="686" font-size="17.5">80 feedback probes</text><text x="355" y="710" font-size="17.5">175 inverse models tested</text>
+ <text x="355" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">knowledge.py</text>
+<path d="M627 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="650" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="650" y="623" width="284" height="5" fill="#006b5e"/>
+ <text x="662" y="658" font-size="21" font-weight="bold">Check constraints</text>
+ <text x="662" y="686" font-size="17.5">Rotation and response</text><text x="662" y="710" font-size="17.5">Interlock and output limits</text>
+ <text x="662" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">constraints.py</text>
+<path d="M934 690h22" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="957" y="623" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="957" y="623" width="284" height="5" fill="#006b5e"/>
+ <text x="969" y="658" font-size="21" font-weight="bold">Apply or inhibit</text>
+ <text x="969" y="686" font-size="17.5">One bounded command</text><text x="969" y="710" font-size="17.5">Record the next state</text>
+ <text x="969" y="741" font-family="Consolas,monospace" font-size="15.2" fill="#006b5e">knowledge_eval.py</text>
+<path d="M1110 759v22H168v-21" fill="none" stroke="#476274" stroke-width="2" marker-end="url(#arr)"/>
+ <rect x="430" y="767" width="420" height="26" fill="#f5f8fa"/><text x="640" y="787" font-size="17" fill="#476274" text-anchor="middle">Measured response and local error</text>
+<text x="38" y="838" font-size="20" fill="#814722" font-weight="bold" letter-spacing="1.3">04   WHAT IS MEASURED    /    SEPARATE TESTS</text>
+<rect x="36" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="36" y="857" width="284" height="5" fill="#814722"/>
+ <text x="48" y="892" font-size="21" font-weight="bold">Evolution</text>
+ <text x="48" y="920" font-size="17.5">New unit vs fixed capacity</text><text x="48" y="944" font-size="17.5">Multi-step error and reach</text>
+ <text x="48" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">results/summary.json</text>
+<rect x="343" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="343" y="857" width="284" height="5" fill="#814722"/>
+ <text x="355" y="892" font-size="21" font-weight="bold">Decision quality</text>
+ <text x="355" y="920" font-size="17.5">Advice on vs off</text><text x="355" y="944" font-size="17.5">Pair by starting condition</text>
+ <text x="355" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">review/audit/</text>
+<rect x="650" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="650" y="857" width="284" height="5" fill="#814722"/>
+ <text x="662" y="892" font-size="21" font-weight="bold">Transfer</text>
+ <text x="662" y="920" font-size="17.5">Frozen vs remapped</text><text x="662" y="944" font-size="17.5">Identify axes from probes</text>
+ <text x="662" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">transfer_eval.py</text>
+<rect x="957" y="857" width="284" height="136" fill="white" stroke="#cad7dd" rx="8"/>
+ <rect x="957" y="857" width="284" height="5" fill="#814722"/>
+ <text x="969" y="892" font-size="21" font-weight="bold">Safety boundary</text>
+ <text x="969" y="920" font-size="17.5">Counterexamples and faults</text><text x="969" y="944" font-size="17.5">Test all 64 input patterns</text>
+ <text x="969" y="975" font-family="Consolas,monospace" font-size="15.2" fill="#814722">constraint_eval.py</text>
+<text x="38" y="1044" font-size="19" fill="#476274">Weights exclude search, manually specified features, runtime state and experiment-only controls.</text></g></svg>

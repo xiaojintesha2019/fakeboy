@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the Fakeboy research software and preprint."
+title: "Fakeboy: Small Predictive Units for Feedback Control in Changing Physical Environments"
+authors:
+  - name: "xiaojintesha2019"
+version: "0.1.0"
+license: MIT
+date-released: 2026-12-17
+repository-code: "https://github.com/xiaojintesha2019/fakeboy"
+url: "https://github.com/xiaojintesha2019/fakeboy/blob/main/paper/fakeboy.pdf"
